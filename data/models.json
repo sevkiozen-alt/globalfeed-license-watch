@@ -1009,6 +1009,46 @@
   "license_name": null,
   "license_sha256": null
  },
+ "ibm-granite/granite-docling-v2-2b": {
+  "changed": null,
+  "created": "2026-11-23",
+  "first_seen": "2026-11-30",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "ibm-granite/granite-docling-v2-2b-mlx": {
+  "changed": null,
+  "created": "2026-11-26",
+  "first_seen": "2026-11-30",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "ibm-granite/granite-docling-v2-500m-mlx": {
+  "changed": null,
+  "created": "2026-11-26",
+  "first_seen": "2026-11-30",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "ibm-granite/granite-embedding-748m-vision-r2": {
+  "changed": null,
+  "created": "2026-10-30",
+  "first_seen": "2026-11-30",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": "LICENSE",
+  "license_name": null,
+  "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+ },
  "ibm-granite/granite-embedding-small-english-r2": {
   "changed": null,
   "created": "2025-07-17",
@@ -1209,6 +1249,46 @@
   "license_name": null,
   "license_sha256": "8542b3a65414366ae3228e8f1658e538ec95f9b8855599c9c6e36751d592be66"
  },
+ "microsoft/CogACT2-LIBERO": {
+  "changed": null,
+  "created": "2026-11-26",
+  "first_seen": "2026-11-30",
+  "gated": false,
+  "license": null,
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "microsoft/CogACT2-RoboDojo": {
+  "changed": null,
+  "created": "2026-11-26",
+  "first_seen": "2026-11-30",
+  "gated": false,
+  "license": null,
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "microsoft/CogACT2-RoboTwin-Clean": {
+  "changed": null,
+  "created": "2026-11-26",
+  "first_seen": "2026-11-30",
+  "gated": false,
+  "license": null,
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "microsoft/CogACT2-RoboTwin-CleanRandom": {
+  "changed": null,
+  "created": "2026-11-26",
+  "first_seen": "2026-11-30",
+  "gated": false,
+  "license": null,
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
  "microsoft/Florence-2-base": {
   "changed": null,
   "created": "2024-06-15",
@@ -1338,6 +1418,16 @@
   "license_file": "LICENSE",
   "license_name": null,
   "license_sha256": "d242ebedb53ffd7e26c220e3305665ca47e4e5267fa62ff4cdeb3953b8353c78"
+ },
+ "mistralai/Mistral-Multimodal-Embed-1B": {
+  "changed": null,
+  "created": "2026-11-18",
+  "first_seen": "2026-11-30",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": "LICENSE",
+  "license_name": null,
+  "license_sha256": "56c6305bcec42b766e93e39d38cdce24f61588719afee085d86c0fa741c20a61"
  },
  "mistralai/Timestral-123M": {
   "changed": null,
@@ -1779,6 +1869,16 @@
   "license_name": null,
   "license_sha256": "9bf87e91dee64f45a48255698a85ad6828875f90bbf485b47ac6bb181f16227d"
  },
+ "stabilityai/sdxl-base_m1.0_npu": {
+  "changed": null,
+  "created": "2026-10-26",
+  "first_seen": "2026-11-30",
+  "gated": false,
+  "license": "openrail++",
+  "license_file": "LICENSE",
+  "license_name": null,
+  "license_sha256": "9bf87e91dee64f45a48255698a85ad6828875f90bbf485b47ac6bb181f16227d"
+ },
  "stabilityai/sdxl-turbo": {
   "changed": null,
   "created": "2023-11-27",
@@ -1799,6 +1899,16 @@
   "license_name": "stabilityai-ai-community",
   "license_sha256": "79eda083d6eb7ae2714e2b9115ea5eef6b6fa6a6d597f38a439a0a0d22cb2b38"
  },
+ "stabilityai/sdxl-turbo_m1.0_npu": {
+  "changed": null,
+  "created": "2026-11-09",
+  "first_seen": "2026-11-30",
+  "gated": false,
+  "license": "other",
+  "license_file": "LICENSE",
+  "license_name": "stabilityai-ai-community",
+  "license_sha256": "79eda083d6eb7ae2714e2b9115ea5eef6b6fa6a6d597f38a439a0a0d22cb2b38"
+ },
  "stabilityai/stable-audio-3-optimized": {
   "changed": null,
   "created": "2026-05-18",
@@ -1813,6 +1923,16 @@
   "changed": null,
   "created": "2026-10-26",
   "first_seen": "2026-11-04",
+  "gated": false,
+  "license": "other",
+  "license_file": null,
+  "license_name": "stabilityai-ai-community",
+  "license_sha256": null
+ },
+ "stabilityai/stable-diffusion-3.5-medium_m1.0_npu": {
+  "changed": null,
+  "created": "2026-10-26",
+  "first_seen": "2026-11-30",
   "gated": false,
   "license": "other",
   "license_file": null,

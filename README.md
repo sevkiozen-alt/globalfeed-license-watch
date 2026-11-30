@@ -43,7 +43,7 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2026-11-29 · 225 models_
+_Last checked: 2026-11-30 · 237 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
@@ -117,6 +117,10 @@ _Last checked: 2026-11-29 · 225 models_
 | google | [vit-base-patch16-224](https://huggingface.co/google/vit-base-patch16-224) | apache-2.0 | none | - |
 | ibm-granite | [granite-4.1-3b](https://huggingface.co/ibm-granite/granite-4.1-3b) | apache-2.0 | none | - |
 | ibm-granite | [granite-docling-258M](https://huggingface.co/ibm-granite/granite-docling-258M) | apache-2.0 | none | - |
+| ibm-granite | [granite-docling-v2-2b](https://huggingface.co/ibm-granite/granite-docling-v2-2b) | apache-2.0 | none | - |
+| ibm-granite | [granite-docling-v2-2b-mlx](https://huggingface.co/ibm-granite/granite-docling-v2-2b-mlx) | apache-2.0 | none | - |
+| ibm-granite | [granite-docling-v2-500m-mlx](https://huggingface.co/ibm-granite/granite-docling-v2-500m-mlx) | apache-2.0 | none | - |
+| ibm-granite | [granite-embedding-748m-vision-r2](https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2) | apache-2.0 | [LICENSE](data/licenses/ibm-granite/granite-embedding-748m-vision-r2.txt) | - |
 | ibm-granite | [granite-embedding-small-english-r2](https://huggingface.co/ibm-granite/granite-embedding-small-english-r2) | apache-2.0 | none | - |
 | ibm-granite | [granite-speech-5.0-2b-ONNX](https://huggingface.co/ibm-granite/granite-speech-5.0-2b-ONNX) | apache-2.0 | none | - |
 | ibm-granite | [granite-switch-4.1-30b-GGUF](https://huggingface.co/ibm-granite/granite-switch-4.1-30b-GGUF) | apache-2.0 | none | - |
@@ -147,6 +151,10 @@ _Last checked: 2026-11-29 · 225 models_
 | microsoft | [Aion-1.0-Instruct-2.3B](https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B) | mit | [LICENSE](data/licenses/microsoft/Aion-1.0-Instruct-2.3B.txt) | - |
 | microsoft | [Aion-1.0-Instruct-2.3B-ONNX-WebGPU](https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B-ONNX-WebGPU) | mit | [LICENSE](data/licenses/microsoft/Aion-1.0-Instruct-2.3B-ONNX-WebGPU.txt) | - |
 | microsoft | [BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext](https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext) | mit | [LICENSE.md](data/licenses/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext.txt) | - |
+| microsoft | [CogACT2-LIBERO](https://huggingface.co/microsoft/CogACT2-LIBERO) | not set | none | - |
+| microsoft | [CogACT2-RoboDojo](https://huggingface.co/microsoft/CogACT2-RoboDojo) | not set | none | - |
+| microsoft | [CogACT2-RoboTwin-Clean](https://huggingface.co/microsoft/CogACT2-RoboTwin-Clean) | not set | none | - |
+| microsoft | [CogACT2-RoboTwin-CleanRandom](https://huggingface.co/microsoft/CogACT2-RoboTwin-CleanRandom) | not set | none | - |
 | microsoft | [Florence-2-base](https://huggingface.co/microsoft/Florence-2-base) | mit | [LICENSE](data/licenses/microsoft/Florence-2-base.txt) | - |
 | microsoft | [Mage-VL-Cowork](https://huggingface.co/microsoft/Mage-VL-Cowork) | apache-2.0 | [LICENSE](data/licenses/microsoft/Mage-VL-Cowork.txt) | - |
 | microsoft | [mdeberta-v3-base](https://huggingface.co/microsoft/mdeberta-v3-base) | mit | none | - |
@@ -169,6 +177,7 @@ _Last checked: 2026-11-29 · 225 models_
 | mistralai | [Mistral-7B-Instruct-v0.3](https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3) | apache-2.0 | none | - |
 | mistralai | [Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1) | apache-2.0 | none | - |
 | mistralai | [Mistral-Large-4-1T-A52B-NVFP4](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B-NVFP4) | other | [LICENSE](data/licenses/mistralai/Mistral-Large-4-1T-A52B-NVFP4.txt) | - |
+| mistralai | [Mistral-Multimodal-Embed-1B](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) | apache-2.0 | [LICENSE](data/licenses/mistralai/Mistral-Multimodal-Embed-1B.txt) | - |
 | mistralai | [Timestral-123M](https://huggingface.co/mistralai/Timestral-123M) | other | [LICENSE](data/licenses/mistralai/Timestral-123M.txt) | - |
 | mistralai | [Timestral-28M](https://huggingface.co/mistralai/Timestral-28M) | other | [LICENSE](data/licenses/mistralai/Timestral-28M.txt) | - |
 | mistralai | [Timestral-5M](https://huggingface.co/mistralai/Timestral-5M) | other | [LICENSE](data/licenses/mistralai/Timestral-5M.txt) | - |
@@ -225,10 +234,13 @@ _Last checked: 2026-11-29 · 225 models_
 | stabilityai | [sd-turbo](https://huggingface.co/stabilityai/sd-turbo) | not set | [LICENSE.md](data/licenses/stabilityai/sd-turbo.txt) | - |
 | stabilityai | [sd-vae-ft-mse](https://huggingface.co/stabilityai/sd-vae-ft-mse) | mit | none | - |
 | stabilityai | [sdxl-base-amdnpu-medusa](https://huggingface.co/stabilityai/sdxl-base-amdnpu-medusa) | openrail++ | [LICENSE](data/licenses/stabilityai/sdxl-base-amdnpu-medusa.txt) | 2026-11-09 |
+| stabilityai | [sdxl-base_m1.0_npu](https://huggingface.co/stabilityai/sdxl-base_m1.0_npu) | openrail++ | [LICENSE](data/licenses/stabilityai/sdxl-base_m1.0_npu.txt) | - |
 | stabilityai | [sdxl-turbo](https://huggingface.co/stabilityai/sdxl-turbo) | other (sai-nc-community) | [LICENSE.md](data/licenses/stabilityai/sdxl-turbo.txt) | - |
 | stabilityai | [sdxl-turbo-amdnpu-medusa](https://huggingface.co/stabilityai/sdxl-turbo-amdnpu-medusa) | other (stabilityai-ai-community) | [LICENSE](data/licenses/stabilityai/sdxl-turbo-amdnpu-medusa.txt) | - |
+| stabilityai | [sdxl-turbo_m1.0_npu](https://huggingface.co/stabilityai/sdxl-turbo_m1.0_npu) | other (stabilityai-ai-community) | [LICENSE](data/licenses/stabilityai/sdxl-turbo_m1.0_npu.txt) | - |
 | stabilityai | [stable-audio-3-optimized](https://huggingface.co/stabilityai/stable-audio-3-optimized) | other (stable-audio-community) | [LICENSE.md](data/licenses/stabilityai/stable-audio-3-optimized.txt) | - |
 | stabilityai | [stable-diffusion-3.5-medium-amdnpu-medusa](https://huggingface.co/stabilityai/stable-diffusion-3.5-medium-amdnpu-medusa) | other (stabilityai-ai-community) | none | - |
+| stabilityai | [stable-diffusion-3.5-medium_m1.0_npu](https://huggingface.co/stabilityai/stable-diffusion-3.5-medium_m1.0_npu) | other (stabilityai-ai-community) | none | - |
 | stabilityai | [stable-diffusion-xl-base-1.0](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0) | openrail++ | [LICENSE.md](data/licenses/stabilityai/stable-diffusion-xl-base-1.0.txt) | - |
 | stepfun-ai | [GOT-OCR-2.0-hf](https://huggingface.co/stepfun-ai/GOT-OCR-2.0-hf) | apache-2.0 | none | - |
 | stepfun-ai | [GOT-OCR2_0](https://huggingface.co/stepfun-ai/GOT-OCR2_0) | apache-2.0 | none | - |
