@@ -439,6 +439,16 @@
   "license_name": null,
   "license_sha256": null
  },
+ "allenai/DR-Tulu2-4B": {
+  "changed": null,
+  "created": "2026-11-30",
+  "first_seen": "2026-12-01",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
  "allenai/HiRO-ACEv2": {
   "changed": null,
   "created": "2026-10-12",
@@ -719,6 +729,16 @@
   "license_name": null,
   "license_sha256": null
  },
+ "baidu/Unlimited-SVG": {
+  "changed": null,
+  "created": "2026-11-25",
+  "first_seen": "2026-12-01",
+  "gated": false,
+  "license": "mit",
+  "license_file": "LICENSE",
+  "license_name": null,
+  "license_sha256": "574897fbc28338fab9e68c92e2ee17b5a011e0e7dca3dab94974a1db80863c56"
+ },
  "black-forest-labs/FLUX.1-dev": {
   "changed": null,
   "created": "2024-07-31",
@@ -898,6 +918,16 @@
   "license_file": "LICENSE",
   "license_name": null,
   "license_sha256": "f2c6c602815669d292889e5be8c802f2ed950653b77999b1584e8e6aed25d040"
+ },
+ "google/cellgemma-e4b": {
+  "changed": null,
+  "created": "2026-09-27",
+  "first_seen": "2026-12-01",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
  },
  "google/electra-base-discriminator": {
   "changed": null,
@@ -1369,6 +1399,26 @@
   "license_name": null,
   "license_sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
  },
+ "microsoft/vermeer-L-CA": {
+  "changed": null,
+  "created": "2026-11-30",
+  "first_seen": "2026-12-01",
+  "gated": false,
+  "license": null,
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "microsoft/vermeer-L-esm6B-multiscale": {
+  "changed": null,
+  "created": "2026-11-30",
+  "first_seen": "2026-12-01",
+  "gated": false,
+  "license": null,
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
  "microsoft/wavlm-large": {
   "changed": null,
   "created": "2022-03-02",
@@ -1539,6 +1589,26 @@
   "license_name": "kimi-k3.1-pro",
   "license_sha256": "da05c356f773d22a0e1c6de390f280304d7cee6eb56fa161aa789d30dedba63b"
  },
+ "nvidia/CodonFM-Encodon-5B-CDWT-v1": {
+  "changed": null,
+  "created": "2026-11-25",
+  "first_seen": "2026-12-01",
+  "gated": false,
+  "license": "other",
+  "license_file": null,
+  "license_name": "nvidia-open-model-license",
+  "license_sha256": null
+ },
+ "nvidia/CodonFM-Encodon-5B-v1": {
+  "changed": null,
+  "created": "2026-11-24",
+  "first_seen": "2026-12-01",
+  "gated": false,
+  "license": "other",
+  "license_file": null,
+  "license_name": "nvidia-open-model-license",
+  "license_sha256": null
+ },
  "nvidia/Cosmos3-Nano": {
   "changed": null,
   "created": "2026-03-10",
@@ -1663,6 +1733,16 @@
   "changed": null,
   "created": "2026-11-13",
   "first_seen": "2026-11-26",
+  "gated": false,
+  "license": "other",
+  "license_file": "LICENSE",
+  "license_name": "openmdw-1.1",
+  "license_sha256": "5ae76a0d16eef67e28c81bfdb0b3c8687d14e9b57094090151e7541aac457ae9"
+ },
+ "nvidia/Nemotron-3.5-Rerank-1B-NVFP4": {
+  "changed": null,
+  "created": "2026-11-18",
+  "first_seen": "2026-12-01",
   "gated": false,
   "license": "other",
   "license_file": "LICENSE",
@@ -1838,6 +1918,16 @@
   "license_file": "LICENSE.md",
   "license_name": "stable-audio-community",
   "license_sha256": "d6f6b1a4dce5c852bd6d7d9482d002baf0ccdb71e662250b73be9eec8764ee8d"
+ },
+ "stabilityai/TripoSR": {
+  "changed": null,
+  "created": "2024-02-29",
+  "first_seen": "2026-12-01",
+  "gated": false,
+  "license": "mit",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
  },
  "stabilityai/sd-turbo": {
   "changed": null,

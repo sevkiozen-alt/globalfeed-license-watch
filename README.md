@@ -43,12 +43,13 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2026-11-30 · 237 models_
+_Last checked: 2026-12-01 · 246 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
 | allenai | [ACE2.5-ERA5](https://huggingface.co/allenai/ACE2.5-ERA5) | apache-2.0 | none | - |
 | allenai | [AstaBrief_8B_SFT](https://huggingface.co/allenai/AstaBrief_8B_SFT) | apache-2.0 | none | - |
+| allenai | [DR-Tulu2-4B](https://huggingface.co/allenai/DR-Tulu2-4B) | apache-2.0 | none | - |
 | allenai | [HiRO-ACEv2](https://huggingface.co/allenai/HiRO-ACEv2) | apache-2.0 | none | - |
 | allenai | [LitAgent-Joint-SFT-9B-lg7eae-2n](https://huggingface.co/allenai/LitAgent-Joint-SFT-9B-lg7eae-2n) | not set | none | - |
 | allenai | [longformer-base-4096](https://huggingface.co/allenai/longformer-base-4096) | apache-2.0 | none | - |
@@ -77,6 +78,7 @@ _Last checked: 2026-11-30 · 237 models_
 | baidu | [Qianfan-OCR](https://huggingface.co/baidu/Qianfan-OCR) | apache-2.0 | [LICENSE](data/licenses/baidu/Qianfan-OCR.txt) | - |
 | baidu | [Unlimited-OCR](https://huggingface.co/baidu/Unlimited-OCR) | mit | [LICENSE](data/licenses/baidu/Unlimited-OCR.txt) | - |
 | baidu | [Unlimited-OCR-2](https://huggingface.co/baidu/Unlimited-OCR-2) | mit | none | - |
+| baidu | [Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | mit | [LICENSE](data/licenses/baidu/Unlimited-SVG.txt) | - |
 | black-forest-labs | [flux-3-image-klein](https://huggingface.co/black-forest-labs/flux-3-image-klein) | other (flux-kommunity-license) | [LICENSE.md](data/licenses/black-forest-labs/flux-3-image-klein.txt) | - |
 | black-forest-labs | [flux-3-image-klein-base](https://huggingface.co/black-forest-labs/flux-3-image-klein-base) | other (flux-kommunity-license) | [LICENSE.md](data/licenses/black-forest-labs/flux-3-image-klein-base.txt) | - |
 | black-forest-labs | [flux-3-image-klein-comfy](https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy) | other (flux-kommunity-license) | [LICENSE.md](data/licenses/black-forest-labs/flux-3-image-klein-comfy.txt) | - |
@@ -106,6 +108,7 @@ _Last checked: 2026-11-30 · 237 models_
 | deepseek-ai | [DeepSeek-V4-Pro-0813](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813) | mit | [LICENSE](data/licenses/deepseek-ai/DeepSeek-V4-Pro-0813.txt) | - |
 | deepseek-ai | [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) | mit | [LICENSE](data/licenses/deepseek-ai/DeepSeek-V4.1-Flash.txt) | - |
 | deepseek-ai | [DeepSeek-V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) | mit | [LICENSE](data/licenses/deepseek-ai/DeepSeek-V4.1-Flash-1017.txt) | - |
+| google | [cellgemma-e4b](https://huggingface.co/google/cellgemma-e4b) | apache-2.0 | none | - |
 | google | [electra-base-discriminator](https://huggingface.co/google/electra-base-discriminator) | apache-2.0 | none | - |
 | google | [embeddinggemma-2](https://huggingface.co/google/embeddinggemma-2) | apache-2.0 | none | - |
 | google | [gemma-4-26B-A4B-it](https://huggingface.co/google/gemma-4-26B-A4B-it) | apache-2.0 | none | - |
@@ -163,6 +166,8 @@ _Last checked: 2026-11-30 · 237 models_
 | microsoft | [TRELLIS-image-large](https://huggingface.co/microsoft/TRELLIS-image-large) | mit | none | - |
 | microsoft | [TRELLIS.2-4B](https://huggingface.co/microsoft/TRELLIS.2-4B) | mit | none | - |
 | microsoft | [UserRepGen-4B](https://huggingface.co/microsoft/UserRepGen-4B) | mit | [LICENSE.Qwen](data/licenses/microsoft/UserRepGen-4B.txt) | - |
+| microsoft | [vermeer-L-CA](https://huggingface.co/microsoft/vermeer-L-CA) | not set | none | - |
+| microsoft | [vermeer-L-esm6B-multiscale](https://huggingface.co/microsoft/vermeer-L-esm6B-multiscale) | not set | none | - |
 | microsoft | [wavlm-large](https://huggingface.co/microsoft/wavlm-large) | not set | none | - |
 | MiniMaxAI | [MiniMax-H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) | other (minimax-h3-community-license-agreement) | [LICENSE](data/licenses/MiniMaxAI/MiniMax-H3.txt) | - |
 | MiniMaxAI | [MiniMax-H3-Image](https://huggingface.co/MiniMaxAI/MiniMax-H3-Image) | other (minimax-h3-image-community-license-agreement) | [LICENSE](data/licenses/MiniMaxAI/MiniMax-H3-Image.txt) | - |
@@ -190,6 +195,8 @@ _Last checked: 2026-11-30 · 237 models_
 | moonshotai | [Kimi-K3](https://huggingface.co/moonshotai/Kimi-K3) | other (kimi-k3) | [LICENSE](data/licenses/moonshotai/Kimi-K3.txt) | - |
 | moonshotai | [Kimi-K3.1-Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) | other (kimi-k3.1-pro) | [LICENSE](data/licenses/moonshotai/Kimi-K3.1-Pro.txt) | - |
 | nvidia | [bigvgan_v2_22khz_80band_256x](https://huggingface.co/nvidia/bigvgan_v2_22khz_80band_256x) | mit | [LICENSE](data/licenses/nvidia/bigvgan_v2_22khz_80band_256x.txt) | - |
+| nvidia | [CodonFM-Encodon-5B-CDWT-v1](https://huggingface.co/nvidia/CodonFM-Encodon-5B-CDWT-v1) | other (nvidia-open-model-license) | none | - |
+| nvidia | [CodonFM-Encodon-5B-v1](https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1) | other (nvidia-open-model-license) | none | - |
 | nvidia | [Cosmos3-Nano](https://huggingface.co/nvidia/Cosmos3-Nano) | other (openmdw1.1-license) | none | - |
 | nvidia | [DeepSeek-V4.1-Flash-1017-NVFP4](https://huggingface.co/nvidia/DeepSeek-V4.1-Flash-1017-NVFP4) | mit | [LICENSE](data/licenses/nvidia/DeepSeek-V4.1-Flash-1017-NVFP4.txt) | - |
 | nvidia | [Gemma-4-26B-A4B-NVFP4](https://huggingface.co/nvidia/Gemma-4-26B-A4B-NVFP4) | apache-2.0 (apache-license-2.0) | none | - |
@@ -201,6 +208,7 @@ _Last checked: 2026-11-30 · 237 models_
 | nvidia | [MiMo-V2.6-Flash-RL-NVFP4](https://huggingface.co/nvidia/MiMo-V2.6-Flash-RL-NVFP4) | mit | none | - |
 | nvidia | [MotionBricks](https://huggingface.co/nvidia/MotionBricks) | not set | none | - |
 | nvidia | [Nemotron-3.5-Rerank-1B-BF16](https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-BF16) | other (openmdw-1.1) | [LICENSE](data/licenses/nvidia/Nemotron-3.5-Rerank-1B-BF16.txt) | - |
+| nvidia | [Nemotron-3.5-Rerank-1B-NVFP4](https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-NVFP4) | other (openmdw-1.1) | [LICENSE](data/licenses/nvidia/Nemotron-3.5-Rerank-1B-NVFP4.txt) | - |
 | nvidia | [Nemotron-Labs-Sigma-distill-8B-nfe16](https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe16) | other (nvidia-nemotron-open-model-license) | none | - |
 | nvidia | [Nemotron-Labs-Sigma-distill-spec-3B](https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-spec-3B) | other (nvidia-nemotron-open-model-license) | none | - |
 | nvidia | [NVIDIA-Nemotron-3-Nano-30B-A3B-BF16](https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16) | other (nvidia-nemotron-open-model-license) | none | - |
@@ -242,6 +250,7 @@ _Last checked: 2026-11-30 · 237 models_
 | stabilityai | [stable-diffusion-3.5-medium-amdnpu-medusa](https://huggingface.co/stabilityai/stable-diffusion-3.5-medium-amdnpu-medusa) | other (stabilityai-ai-community) | none | - |
 | stabilityai | [stable-diffusion-3.5-medium_m1.0_npu](https://huggingface.co/stabilityai/stable-diffusion-3.5-medium_m1.0_npu) | other (stabilityai-ai-community) | none | - |
 | stabilityai | [stable-diffusion-xl-base-1.0](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0) | openrail++ | [LICENSE.md](data/licenses/stabilityai/stable-diffusion-xl-base-1.0.txt) | - |
+| stabilityai | [TripoSR](https://huggingface.co/stabilityai/TripoSR) | mit | none | - |
 | stepfun-ai | [GOT-OCR-2.0-hf](https://huggingface.co/stepfun-ai/GOT-OCR-2.0-hf) | apache-2.0 | none | - |
 | stepfun-ai | [GOT-OCR2_0](https://huggingface.co/stepfun-ai/GOT-OCR2_0) | apache-2.0 | none | - |
 | stepfun-ai | [Step-3.5-Flash](https://huggingface.co/stepfun-ai/Step-3.5-Flash) | apache-2.0 | none | - |
