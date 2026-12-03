@@ -43,7 +43,7 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2026-12-01 · 246 models_
+_Last checked: 2026-12-03 · 256 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
@@ -55,6 +55,10 @@ _Last checked: 2026-12-01 · 246 models_
 | allenai | [longformer-base-4096](https://huggingface.co/allenai/longformer-base-4096) | apache-2.0 | none | - |
 | allenai | [maniflow-tb](https://huggingface.co/allenai/maniflow-tb) | apache-2.0 | [LICENSE](data/licenses/allenai/maniflow-tb.txt) | - |
 | allenai | [Molmo2-4B-tb](https://huggingface.co/allenai/Molmo2-4B-tb) | apache-2.0 | none | - |
+| allenai | [molmoweb2_4B](https://huggingface.co/allenai/molmoweb2_4B) | apache-2.0 | none | - |
+| allenai | [molmoweb2_9B](https://huggingface.co/allenai/molmoweb2_9B) | apache-2.0 | none | - |
+| allenai | [molmoweb2_9B_stage1](https://huggingface.co/allenai/molmoweb2_9B_stage1) | apache-2.0 | none | - |
+| allenai | [molmoweb2_9B_stage2](https://huggingface.co/allenai/molmoweb2_9B_stage2) | apache-2.0 | none | - |
 | allenai | [OLMo-2-0425-1B](https://huggingface.co/allenai/OLMo-2-0425-1B) | apache-2.0 | none | - |
 | allenai | [Olmo-3-7B-Instruct](https://huggingface.co/allenai/Olmo-3-7B-Instruct) | apache-2.0 | none | - |
 | allenai | [olmOCR-2-7B-1025-FP8](https://huggingface.co/allenai/olmOCR-2-7B-1025-FP8) | apache-2.0 | none | - |
@@ -132,6 +136,7 @@ _Last checked: 2026-12-01 · 246 models_
 | ibm-granite | [granite-timeseries-patchtst-fm-r2](https://huggingface.co/ibm-granite/granite-timeseries-patchtst-fm-r2) | openmdw-1.0 | [LICENSE](data/licenses/ibm-granite/granite-timeseries-patchtst-fm-r2.txt) | - |
 | ibm-granite | [granite-timeseries-tspulse-r1](https://huggingface.co/ibm-granite/granite-timeseries-tspulse-r1) | apache-2.0 | none | - |
 | ibm-granite | [granite-timeseries-ttm-r3](https://huggingface.co/ibm-granite/granite-timeseries-ttm-r3) | apache-2.0 | none | - |
+| ibm-granite | [granite-vision-5.0-4b-GGUF](https://huggingface.co/ibm-granite/granite-vision-5.0-4b-GGUF) | apache-2.0 | none | - |
 | LiquidAI | [d1-2B-GGUF](https://huggingface.co/LiquidAI/d1-2B-GGUF) | other (lfm1.0) | [LICENSE](data/licenses/LiquidAI/d1-2B-GGUF.txt) | - |
 | LiquidAI | [d1-Omni-2B-GGUF](https://huggingface.co/LiquidAI/d1-Omni-2B-GGUF) | other (lfm1.0) | [LICENSE](data/licenses/LiquidAI/d1-Omni-2B-GGUF.txt) | - |
 | LiquidAI | [LFM2.5-2.6B-GGUF](https://huggingface.co/LiquidAI/LFM2.5-2.6B-GGUF) | other (lfm1.0) | [LICENSE](data/licenses/LiquidAI/LFM2.5-2.6B-GGUF.txt) | - |
@@ -194,6 +199,7 @@ _Last checked: 2026-12-01 · 246 models_
 | moonshotai | [Kimi-K2.7-Code](https://huggingface.co/moonshotai/Kimi-K2.7-Code) | other (modified-mit) | [LICENSE](data/licenses/moonshotai/Kimi-K2.7-Code.txt) | - |
 | moonshotai | [Kimi-K3](https://huggingface.co/moonshotai/Kimi-K3) | other (kimi-k3) | [LICENSE](data/licenses/moonshotai/Kimi-K3.txt) | - |
 | moonshotai | [Kimi-K3.1-Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) | other (kimi-k3.1-pro) | [LICENSE](data/licenses/moonshotai/Kimi-K3.1-Pro.txt) | - |
+| nvidia | [asenavln-4b](https://huggingface.co/nvidia/asenavln-4b) | other (nvidia-oneway-noncommercial) | [LICENSE](data/licenses/nvidia/asenavln-4b.txt) | - |
 | nvidia | [bigvgan_v2_22khz_80band_256x](https://huggingface.co/nvidia/bigvgan_v2_22khz_80band_256x) | mit | [LICENSE](data/licenses/nvidia/bigvgan_v2_22khz_80band_256x.txt) | - |
 | nvidia | [CodonFM-Encodon-5B-CDWT-v1](https://huggingface.co/nvidia/CodonFM-Encodon-5B-CDWT-v1) | other (nvidia-open-model-license) | none | - |
 | nvidia | [CodonFM-Encodon-5B-v1](https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1) | other (nvidia-open-model-license) | none | - |
@@ -206,6 +212,8 @@ _Last checked: 2026-12-01 · 246 models_
 | nvidia | [Metatron-v1](https://huggingface.co/nvidia/Metatron-v1) | other (nvidia-open-model-license) | [LICENSE.pdf](data/licenses/nvidia/Metatron-v1.txt) | - |
 | nvidia | [MetricTrail](https://huggingface.co/nvidia/MetricTrail) | other (nvidia-open-model-license) | none | - |
 | nvidia | [MiMo-V2.6-Flash-RL-NVFP4](https://huggingface.co/nvidia/MiMo-V2.6-Flash-RL-NVFP4) | mit | none | - |
+| nvidia | [MiniMax-H3-FP8](https://huggingface.co/nvidia/MiniMax-H3-FP8) | other (nvidia-open-model-agreement) | [LICENSE](data/licenses/nvidia/MiniMax-H3-FP8.txt) | - |
+| nvidia | [MiniMax-H3-NVFP4](https://huggingface.co/nvidia/MiniMax-H3-NVFP4) | other (nvidia-open-model-agreement) | [LICENSE](data/licenses/nvidia/MiniMax-H3-NVFP4.txt) | - |
 | nvidia | [MotionBricks](https://huggingface.co/nvidia/MotionBricks) | not set | none | - |
 | nvidia | [Nemotron-3.5-Rerank-1B-BF16](https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-BF16) | other (openmdw-1.1) | [LICENSE](data/licenses/nvidia/Nemotron-3.5-Rerank-1B-BF16.txt) | - |
 | nvidia | [Nemotron-3.5-Rerank-1B-NVFP4](https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-NVFP4) | other (openmdw-1.1) | [LICENSE](data/licenses/nvidia/Nemotron-3.5-Rerank-1B-NVFP4.txt) | - |
@@ -274,6 +282,8 @@ _Last checked: 2026-12-01 · 246 models_
 | tencent | [Hy4-FP8](https://huggingface.co/tencent/Hy4-FP8) | other (tencent-hy-license) | [LICENSE](data/licenses/tencent/Hy4-FP8.txt) | - |
 | tencent | [OmniEVIE-4B](https://huggingface.co/tencent/OmniEVIE-4B) | apache-2.0 | [LICENSE.txt](data/licenses/tencent/OmniEVIE-4B.txt) | - |
 | tencent | [Qwen3.8-27B-DSpine-b16](https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16) | apache-2.0 | [LICENSE](data/licenses/tencent/Qwen3.8-27B-DSpine-b16.txt) | - |
+| tencent | [Tencent-Yuanbao-Reranker-v1.5-0.4B](https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B) | other (tencent-yuanbao-reranker-license) | [LICENSE](data/licenses/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B.txt) | - |
+| tencent | [Tencent-Yuanbao-Reranker-v1.5-2B](https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-2B) | other (tencent-yuanbao-reranker-license) | [LICENSE](data/licenses/tencent/Tencent-Yuanbao-Reranker-v1.5-2B.txt) | - |
 | tencent | [WeMM-Ecom-2B-GPTQ](https://huggingface.co/tencent/WeMM-Ecom-2B-GPTQ) | apache-2.0 | [LICENSE](data/licenses/tencent/WeMM-Ecom-2B-GPTQ.txt) | - |
 | tencent | [WeMM-Ecom-35B-A3B-GPTQ](https://huggingface.co/tencent/WeMM-Ecom-35B-A3B-GPTQ) | apache-2.0 | [LICENSE](data/licenses/tencent/WeMM-Ecom-35B-A3B-GPTQ.txt) | - |
 | tencent | [WeMM-Ecom-4B-GPTQ](https://huggingface.co/tencent/WeMM-Ecom-4B-GPTQ) | apache-2.0 | [LICENSE](data/licenses/tencent/WeMM-Ecom-4B-GPTQ.txt) | - |

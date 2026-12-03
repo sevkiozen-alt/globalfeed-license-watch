@@ -559,6 +559,46 @@
   "license_name": null,
   "license_sha256": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c"
  },
+ "allenai/molmoweb2_4B": {
+  "changed": null,
+  "created": "2026-11-30",
+  "first_seen": "2026-12-03",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "allenai/molmoweb2_9B": {
+  "changed": null,
+  "created": "2026-11-30",
+  "first_seen": "2026-12-03",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "allenai/molmoweb2_9B_stage1": {
+  "changed": null,
+  "created": "2026-11-30",
+  "first_seen": "2026-12-03",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "allenai/molmoweb2_9B_stage2": {
+  "changed": null,
+  "created": "2026-11-30",
+  "first_seen": "2026-12-03",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
  "allenai/olmOCR-2-7B-1025-FP8": {
   "changed": null,
   "created": "2025-10-06",
@@ -1159,6 +1199,16 @@
   "license_name": null,
   "license_sha256": null
  },
+ "ibm-granite/granite-vision-5.0-4b-GGUF": {
+  "changed": null,
+  "created": "2026-12-01",
+  "first_seen": "2026-12-03",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
  "meta-llama/Llama-3.1-8B-Instruct": {
   "changed": null,
   "created": "2024-07-18",
@@ -1699,6 +1749,26 @@
   "license_name": null,
   "license_sha256": null
  },
+ "nvidia/MiniMax-H3-FP8": {
+  "changed": null,
+  "created": "2026-11-25",
+  "first_seen": "2026-12-03",
+  "gated": false,
+  "license": "other",
+  "license_file": "LICENSE",
+  "license_name": "nvidia-open-model-agreement",
+  "license_sha256": "59b99642b95ea21630e311198ddbfffbfe05aadba0c2f5d884cbdf4efcc90f44"
+ },
+ "nvidia/MiniMax-H3-NVFP4": {
+  "changed": null,
+  "created": "2026-11-25",
+  "first_seen": "2026-12-03",
+  "gated": false,
+  "license": "other",
+  "license_file": "LICENSE",
+  "license_name": "nvidia-open-model-agreement",
+  "license_sha256": "59b99642b95ea21630e311198ddbfffbfe05aadba0c2f5d884cbdf4efcc90f44"
+ },
  "nvidia/MotionBricks": {
   "changed": null,
   "created": "2026-10-23",
@@ -1808,6 +1878,16 @@
   "license_file": "LICENSE",
   "license_name": "nvidia-open-model-license",
   "license_sha256": "a0dc422560841fd68e06d974907f8b4c709bca44a67daad2b528437bdf676c08"
+ },
+ "nvidia/asenavln-4b": {
+  "changed": null,
+  "created": "2026-12-02",
+  "first_seen": "2026-12-03",
+  "gated": false,
+  "license": "other",
+  "license_file": "LICENSE",
+  "license_name": "nvidia-oneway-noncommercial",
+  "license_sha256": "c01d9b8580f62f6a5d848c9627afe7898719f1395f0d51a415ca00481efe3637"
  },
  "nvidia/bigvgan_v2_22khz_80band_256x": {
   "changed": null,
@@ -2268,6 +2348,26 @@
   "license_file": "LICENSE",
   "license_name": null,
   "license_sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a"
+ },
+ "tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B": {
+  "changed": null,
+  "created": "2026-11-30",
+  "first_seen": "2026-12-03",
+  "gated": false,
+  "license": "other",
+  "license_file": "LICENSE",
+  "license_name": "tencent-yuanbao-reranker-license",
+  "license_sha256": "8aa3266b5ee2547ba5333c39d106f549da6093b3ac80c208420dffbfef8637d7"
+ },
+ "tencent/Tencent-Yuanbao-Reranker-v1.5-2B": {
+  "changed": null,
+  "created": "2026-11-30",
+  "first_seen": "2026-12-03",
+  "gated": false,
+  "license": "other",
+  "license_file": "LICENSE",
+  "license_name": "tencent-yuanbao-reranker-license",
+  "license_sha256": "718f762d9cc0e270d2149688a1ae8f9ad9b8793791f0d4a7f0cda615e12aec65"
  },
  "tencent/WeMM-Ecom-2B-GPTQ": {
   "changed": null,
