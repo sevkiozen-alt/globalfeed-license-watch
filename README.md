@@ -43,7 +43,7 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2026-12-03 · 256 models_
+_Last checked: 2026-12-04 · 265 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
@@ -55,6 +55,7 @@ _Last checked: 2026-12-03 · 256 models_
 | allenai | [longformer-base-4096](https://huggingface.co/allenai/longformer-base-4096) | apache-2.0 | none | - |
 | allenai | [maniflow-tb](https://huggingface.co/allenai/maniflow-tb) | apache-2.0 | [LICENSE](data/licenses/allenai/maniflow-tb.txt) | - |
 | allenai | [Molmo2-4B-tb](https://huggingface.co/allenai/Molmo2-4B-tb) | apache-2.0 | none | - |
+| allenai | [Molmo3-8B](https://huggingface.co/allenai/Molmo3-8B) | apache-2.0 | none | - |
 | allenai | [molmoweb2_4B](https://huggingface.co/allenai/molmoweb2_4B) | apache-2.0 | none | - |
 | allenai | [molmoweb2_9B](https://huggingface.co/allenai/molmoweb2_9B) | apache-2.0 | none | - |
 | allenai | [molmoweb2_9B_stage1](https://huggingface.co/allenai/molmoweb2_9B_stage1) | apache-2.0 | none | - |
@@ -105,6 +106,7 @@ _Last checked: 2026-12-03 · 256 models_
 | ByteDance-Seed | [UI-TARS-1.5-7B](https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B) | apache-2.0 | none | - |
 | deepseek-ai | [DeepSeek-OCR](https://huggingface.co/deepseek-ai/DeepSeek-OCR) | mit | [LICENSE](data/licenses/deepseek-ai/DeepSeek-OCR.txt) | - |
 | deepseek-ai | [DeepSeek-R1](https://huggingface.co/deepseek-ai/DeepSeek-R1) | mit | [LICENSE](data/licenses/deepseek-ai/DeepSeek-R1.txt) | - |
+| deepseek-ai | [DeepSeek-V3](https://huggingface.co/deepseek-ai/DeepSeek-V3) | not set | [LICENSE-CODE](data/licenses/deepseek-ai/DeepSeek-V3.txt) | - |
 | deepseek-ai | [DeepSeek-V3.2](https://huggingface.co/deepseek-ai/DeepSeek-V3.2) | mit | [LICENSE](data/licenses/deepseek-ai/DeepSeek-V3.2.txt) | - |
 | deepseek-ai | [DeepSeek-V4-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash) | mit | [LICENSE](data/licenses/deepseek-ai/DeepSeek-V4-Flash.txt) | - |
 | deepseek-ai | [DeepSeek-V4-Flash-0731](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731) | mit | [LICENSE](data/licenses/deepseek-ai/DeepSeek-V4-Flash-0731.txt) | - |
@@ -119,6 +121,8 @@ _Last checked: 2026-12-03 · 256 models_
 | google | [gemma-4-31B-it](https://huggingface.co/google/gemma-4-31B-it) | apache-2.0 | none | - |
 | google | [gemma-4-E4B-it](https://huggingface.co/google/gemma-4-E4B-it) | apache-2.0 | none | - |
 | google | [gnm-v3](https://huggingface.co/google/gnm-v3) | apache-2.0 | none | - |
+| google | [medgemma-2-26B-A4B-it](https://huggingface.co/google/medgemma-2-26B-A4B-it) | other (health-ai-developer-foundations) | none | - |
+| google | [medgemma-2-E4B-it](https://huggingface.co/google/medgemma-2-E4B-it) | other (health-ai-developer-foundations) | none | - |
 | google | [timesfm-3.0-pytorch](https://huggingface.co/google/timesfm-3.0-pytorch) | other (timesfm-non-commercial-license-v1.0) | [LICENSE](data/licenses/google/timesfm-3.0-pytorch.txt) | - |
 | google | [tipsv1-g14-lowres](https://huggingface.co/google/tipsv1-g14-lowres) | apache-2.0 | none | - |
 | google | [vit-base-patch16-224](https://huggingface.co/google/vit-base-patch16-224) | apache-2.0 | none | - |
@@ -199,6 +203,7 @@ _Last checked: 2026-12-03 · 256 models_
 | moonshotai | [Kimi-K2.7-Code](https://huggingface.co/moonshotai/Kimi-K2.7-Code) | other (modified-mit) | [LICENSE](data/licenses/moonshotai/Kimi-K2.7-Code.txt) | - |
 | moonshotai | [Kimi-K3](https://huggingface.co/moonshotai/Kimi-K3) | other (kimi-k3) | [LICENSE](data/licenses/moonshotai/Kimi-K3.txt) | - |
 | moonshotai | [Kimi-K3.1-Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) | other (kimi-k3.1-pro) | [LICENSE](data/licenses/moonshotai/Kimi-K3.1-Pro.txt) | - |
+| nvidia | [Alpamayo2-Edge-Robotics](https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics) | other (nvidia-oneway-noncommercial) | none | - |
 | nvidia | [asenavln-4b](https://huggingface.co/nvidia/asenavln-4b) | other (nvidia-oneway-noncommercial) | [LICENSE](data/licenses/nvidia/asenavln-4b.txt) | - |
 | nvidia | [bigvgan_v2_22khz_80band_256x](https://huggingface.co/nvidia/bigvgan_v2_22khz_80band_256x) | mit | [LICENSE](data/licenses/nvidia/bigvgan_v2_22khz_80band_256x.txt) | - |
 | nvidia | [CodonFM-Encodon-5B-CDWT-v1](https://huggingface.co/nvidia/CodonFM-Encodon-5B-CDWT-v1) | other (nvidia-open-model-license) | none | - |
@@ -246,6 +251,8 @@ _Last checked: 2026-12-03 · 256 models_
 | Qwen | [Qwen3-VL-8B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct) | apache-2.0 | none | - |
 | Qwen | [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | apache-2.0 | [LICENSE](data/licenses/Qwen/Qwen3.8-27B.txt) | - |
 | Qwen | [Qwen3.8-27B-FP8](https://huggingface.co/Qwen/Qwen3.8-27B-FP8) | apache-2.0 | [LICENSE](data/licenses/Qwen/Qwen3.8-27B-FP8.txt) | - |
+| Qwen | [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | apache-2.0 | [LICENSE](data/licenses/Qwen/Qwen4-35B-A3B.txt) | - |
+| Qwen | [Qwen4-35B-A3B-FP8](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8) | apache-2.0 | [LICENSE](data/licenses/Qwen/Qwen4-35B-A3B-FP8.txt) | - |
 | stabilityai | [SAME-L](https://huggingface.co/stabilityai/SAME-L) | other (stable-audio-community) | [LICENSE.md](data/licenses/stabilityai/SAME-L.txt) | - |
 | stabilityai | [sd-turbo](https://huggingface.co/stabilityai/sd-turbo) | not set | [LICENSE.md](data/licenses/stabilityai/sd-turbo.txt) | - |
 | stabilityai | [sd-vae-ft-mse](https://huggingface.co/stabilityai/sd-vae-ft-mse) | mit | none | - |
@@ -270,6 +277,8 @@ _Last checked: 2026-12-03 · 256 models_
 | tencent | [Hunyuan3D-2](https://huggingface.co/tencent/Hunyuan3D-2) | other (tencent-hunyuan-community) | [LICENSE](data/licenses/tencent/Hunyuan3D-2.txt) | - |
 | tencent | [HunyuanOCR](https://huggingface.co/tencent/HunyuanOCR) | other (tencent-hunyuan-community) | [LICENSE](data/licenses/tencent/HunyuanOCR.txt) | - |
 | tencent | [Hy-Embodied-Apexio-1.0](https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0) | not set | none | - |
+| tencent | [Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin](https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin) | apache-2.0 | [LICENSE](data/licenses/tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin.txt) | - |
+| tencent | [Hy-Embodied-Apexio-1.0-s-rynn1.1](https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-s-rynn1.1) | apache-2.0 | [LICENSE](data/licenses/tencent/Hy-Embodied-Apexio-1.0-s-rynn1.1.txt) | - |
 | tencent | [Hy-MT2-1.8B-GGUF](https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF) | apache-2.0 | [LICENSE.txt](data/licenses/tencent/Hy-MT2-1.8B-GGUF.txt) | - |
 | tencent | [Hy-MT2-7B-GGUF](https://huggingface.co/tencent/Hy-MT2-7B-GGUF) | apache-2.0 | [LICENSE.txt](data/licenses/tencent/Hy-MT2-7B-GGUF.txt) | - |
 | tencent | [Hy-Nomas-Diffusers](https://huggingface.co/tencent/Hy-Nomas-Diffusers) | apache-2.0 | [LICENSE](data/licenses/tencent/Hy-Nomas-Diffusers.txt) | - |

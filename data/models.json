@@ -419,6 +419,26 @@
   "license_name": null,
   "license_sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a"
  },
+ "Qwen/Qwen4-35B-A3B": {
+  "changed": null,
+  "created": "2026-12-03",
+  "first_seen": "2026-12-04",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": "LICENSE",
+  "license_name": null,
+  "license_sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a"
+ },
+ "Qwen/Qwen4-35B-A3B-FP8": {
+  "changed": null,
+  "created": "2026-12-03",
+  "first_seen": "2026-12-04",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": "LICENSE",
+  "license_name": null,
+  "license_sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a"
+ },
  "allenai/ACE2.5-ERA5": {
   "changed": null,
   "created": "2026-11-19",
@@ -473,6 +493,16 @@
   "changed": null,
   "created": "2026-11-05",
   "first_seen": "2026-11-06",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "allenai/Molmo3-8B": {
+  "changed": null,
+  "created": "2026-12-02",
+  "first_seen": "2026-12-04",
   "gated": false,
   "license": "apache-2.0",
   "license_file": null,
@@ -889,6 +919,16 @@
   "license_name": null,
   "license_sha256": "1c8f573e830ca9b3ebfeb7ace1823146e22b66f99ee223840e7637c9e745e1c7"
  },
+ "deepseek-ai/DeepSeek-V3": {
+  "changed": null,
+  "created": "2024-12-25",
+  "first_seen": "2026-12-04",
+  "gated": false,
+  "license": null,
+  "license_file": "LICENSE-CODE",
+  "license_name": null,
+  "license_sha256": "1c8f573e830ca9b3ebfeb7ace1823146e22b66f99ee223840e7637c9e745e1c7"
+ },
  "deepseek-ai/DeepSeek-V3.2": {
   "changed": null,
   "created": "2025-12-01",
@@ -1027,6 +1067,26 @@
   "license": "apache-2.0",
   "license_file": null,
   "license_name": null,
+  "license_sha256": null
+ },
+ "google/medgemma-2-26B-A4B-it": {
+  "changed": null,
+  "created": "2026-12-01",
+  "first_seen": "2026-12-04",
+  "gated": true,
+  "license": "other",
+  "license_file": null,
+  "license_name": "health-ai-developer-foundations",
+  "license_sha256": null
+ },
+ "google/medgemma-2-E4B-it": {
+  "changed": null,
+  "created": "2026-12-01",
+  "first_seen": "2026-12-04",
+  "gated": true,
+  "license": "other",
+  "license_file": null,
+  "license_name": "health-ai-developer-foundations",
   "license_sha256": null
  },
  "google/timesfm-3.0-pytorch": {
@@ -1639,6 +1699,16 @@
   "license_name": "kimi-k3.1-pro",
   "license_sha256": "da05c356f773d22a0e1c6de390f280304d7cee6eb56fa161aa789d30dedba63b"
  },
+ "nvidia/Alpamayo2-Edge-Robotics": {
+  "changed": null,
+  "created": "2026-11-30",
+  "first_seen": "2026-12-04",
+  "gated": false,
+  "license": "other",
+  "license_file": null,
+  "license_name": "nvidia-oneway-noncommercial",
+  "license_sha256": null
+ },
  "nvidia/CodonFM-Encodon-5B-CDWT-v1": {
   "changed": null,
   "created": "2026-11-25",
@@ -2228,6 +2298,26 @@
   "license_file": null,
   "license_name": null,
   "license_sha256": null
+ },
+ "tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin": {
+  "changed": null,
+  "created": "2026-11-27",
+  "first_seen": "2026-12-04",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": "LICENSE",
+  "license_name": null,
+  "license_sha256": "f9793b3206ad54f64087e638abc9b5a50018288111c3a7fd2445ecc63c50ba1a"
+ },
+ "tencent/Hy-Embodied-Apexio-1.0-s-rynn1.1": {
+  "changed": null,
+  "created": "2026-11-27",
+  "first_seen": "2026-12-04",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": "LICENSE",
+  "license_name": null,
+  "license_sha256": "f9793b3206ad54f64087e638abc9b5a50018288111c3a7fd2445ecc63c50ba1a"
  },
  "tencent/Hy-MT2-1.8B-GGUF": {
   "changed": null,
