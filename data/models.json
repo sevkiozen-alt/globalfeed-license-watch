@@ -669,6 +669,16 @@
   "license_name": null,
   "license_sha256": null
  },
+ "allenai/vernier": {
+  "changed": null,
+  "created": "2026-12-02",
+  "first_seen": "2026-12-05",
+  "gated": false,
+  "license": "other",
+  "license_file": "LICENSE",
+  "license_name": "olmoearth-artifact-license",
+  "license_sha256": "8836c30b00c12e5a4e9a4b681f85cc37a6e2cb150fd1d9795ef9f2767d945077"
+ },
  "allenai/wildguard": {
   "changed": null,
   "created": "2024-06-15",
@@ -848,6 +858,16 @@
   "license_file": "LICENSE.md",
   "license_name": null,
   "license_sha256": "ca02bc51900ab07789d1b70283329e7137f5af98f5161c23a1c81fc38a4af1fe"
+ },
+ "black-forest-labs/flung-8b": {
+  "changed": null,
+  "created": "2026-12-04",
+  "first_seen": "2026-12-05",
+  "gated": false,
+  "license": "cc-by-nc-4.0",
+  "license_file": "LICENSE",
+  "license_name": null,
+  "license_sha256": "41003d4a74749c0220e33dd415042164b5a1093ed401f36277234f772d22d3d0"
  },
  "black-forest-labs/flux-3-image-klein": {
   "changed": null,
@@ -1459,6 +1479,46 @@
   "license_name": null,
   "license_sha256": null
  },
+ "microsoft/Sico-GUI-0.8B": {
+  "changed": null,
+  "created": "2026-12-04",
+  "first_seen": "2026-12-05",
+  "gated": false,
+  "license": "mit",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "microsoft/Sico-GUI-2B": {
+  "changed": null,
+  "created": "2026-12-04",
+  "first_seen": "2026-12-05",
+  "gated": false,
+  "license": "mit",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "microsoft/Sico-GUI-4B": {
+  "changed": null,
+  "created": "2026-12-04",
+  "first_seen": "2026-12-05",
+  "gated": false,
+  "license": "mit",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "microsoft/Sico-GUI-9B": {
+  "changed": null,
+  "created": "2026-12-04",
+  "first_seen": "2026-12-05",
+  "gated": false,
+  "license": "mit",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
  "microsoft/TRELLIS-image-large": {
   "changed": null,
   "created": "2024-12-02",
@@ -1969,6 +2029,16 @@
   "license_name": null,
   "license_sha256": "90459cd52fc41bd723df7c0c76fac1e4dd60e6bfd644a7e2a93f325bed4f6d95"
  },
+ "nvidia/failure-gen-yam-bimanual-inference": {
+  "changed": null,
+  "created": "2026-12-03",
+  "first_seen": "2026-12-05",
+  "gated": false,
+  "license": null,
+  "license_file": "LICENSE-DATA.md",
+  "license_name": null,
+  "license_sha256": "1d901210abb3a26a99745a03e2e618dd8f6f5e7da7b1064353cecbe89df43589"
+ },
  "openai/circuit-sparsity": {
   "changed": null,
   "created": "2025-12-11",
@@ -2188,6 +2258,16 @@
   "license_file": "LICENSE.md",
   "license_name": null,
   "license_sha256": "19b6998b569b53ac1fc2158a8a3202c8699a9a4605b47075715d9c96be7fb6d0"
+ },
+ "stabilityai/stable-fast-3d": {
+  "changed": null,
+  "created": "2024-07-17",
+  "first_seen": "2026-12-05",
+  "gated": true,
+  "license": "other",
+  "license_file": "LICENSE.md",
+  "license_name": "stabilityai-ai-community",
+  "license_sha256": "9b60b9d0411f54d4087484ad4acf28ca6fd9f6a84c30ddacb04de2c623254749"
  },
  "stepfun-ai/GOT-OCR-2.0-hf": {
   "changed": null,
