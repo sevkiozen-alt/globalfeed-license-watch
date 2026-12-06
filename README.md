@@ -43,7 +43,7 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2026-12-05 · 273 models_
+_Last checked: 2026-12-06 · 273 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
