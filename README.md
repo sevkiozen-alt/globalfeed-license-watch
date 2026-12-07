@@ -43,7 +43,7 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2026-12-06 · 273 models_
+_Last checked: 2026-12-07 · 274 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
@@ -128,6 +128,7 @@ _Last checked: 2026-12-06 · 273 models_
 | google | [timesfm-3.0-pytorch](https://huggingface.co/google/timesfm-3.0-pytorch) | other (timesfm-non-commercial-license-v1.0) | [LICENSE](data/licenses/google/timesfm-3.0-pytorch.txt) | - |
 | google | [tipsv1-g14-lowres](https://huggingface.co/google/tipsv1-g14-lowres) | apache-2.0 | none | - |
 | google | [vit-base-patch16-224](https://huggingface.co/google/vit-base-patch16-224) | apache-2.0 | none | - |
+| ibm-granite | [granite-4.1-30b-fp8](https://huggingface.co/ibm-granite/granite-4.1-30b-fp8) | apache-2.0 | none | - |
 | ibm-granite | [granite-4.1-3b](https://huggingface.co/ibm-granite/granite-4.1-3b) | apache-2.0 | none | - |
 | ibm-granite | [granite-docling-258M](https://huggingface.co/ibm-granite/granite-docling-258M) | apache-2.0 | none | - |
 | ibm-granite | [granite-docling-v2-2b](https://huggingface.co/ibm-granite/granite-docling-v2-2b) | apache-2.0 | none | - |

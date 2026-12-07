@@ -1139,6 +1139,16 @@
   "license_name": null,
   "license_sha256": null
  },
+ "ibm-granite/granite-4.1-30b-fp8": {
+  "changed": null,
+  "created": "2026-04-20",
+  "first_seen": "2026-12-07",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
  "ibm-granite/granite-4.1-3b": {
   "changed": null,
   "created": "2026-04-06",
