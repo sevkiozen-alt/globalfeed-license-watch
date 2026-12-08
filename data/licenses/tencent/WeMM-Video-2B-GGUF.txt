@@ -232,19 +232,7 @@ Please note this model has been modified by Tencent in this distribution.
 Copyright openai/whisper-large-v3 Original author and authors
 Please note this model has been modified by Tencent in this distribution.
 
-3. Qwen/Qwen3.6-35B-A3B
-Copyright 2026 Alibaba Cloud
-Please note this model has been modified by Tencent in this distribution.
-
-4. Qwen/Qwen3.5-9B
-Copyright 2026 Alibaba Cloud
-Please note this model has been modified by Tencent in this distribution.
-
-5. Qwen/Qwen3.5-4B
-Copyright 2026 Alibaba Cloud
-Please note this model has been modified by Tencent in this distribution.
-
-6. Qwen/Qwen3.5-2B
+3. Qwen/Qwen3.5-2B
 Copyright 2026 Alibaba Cloud
 Please note this model has been modified by Tencent in this distribution.
 

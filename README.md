@@ -43,7 +43,7 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2026-12-07 · 274 models_
+_Last checked: 2026-12-08 · 274 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
@@ -306,8 +306,8 @@ _Last checked: 2026-12-07 · 274 models_
 | tencent | [WeMM-Ecom-35B-A3B-GPTQ](https://huggingface.co/tencent/WeMM-Ecom-35B-A3B-GPTQ) | apache-2.0 | [LICENSE](data/licenses/tencent/WeMM-Ecom-35B-A3B-GPTQ.txt) | - |
 | tencent | [WeMM-Ecom-4B-GPTQ](https://huggingface.co/tencent/WeMM-Ecom-4B-GPTQ) | apache-2.0 | [LICENSE](data/licenses/tencent/WeMM-Ecom-4B-GPTQ.txt) | - |
 | tencent | [WeMM-Ecom-9B-GPTQ](https://huggingface.co/tencent/WeMM-Ecom-9B-GPTQ) | apache-2.0 | [LICENSE](data/licenses/tencent/WeMM-Ecom-9B-GPTQ.txt) | - |
-| tencent | [WeMM-Video-2B-GGUF](https://huggingface.co/tencent/WeMM-Video-2B-GGUF) | apache-2.0 | [LICENSE](data/licenses/tencent/WeMM-Video-2B-GGUF.txt) | - |
-| tencent | [WeMM-Video-2B-NVFP4](https://huggingface.co/tencent/WeMM-Video-2B-NVFP4) | apache-2.0 | [LICENSE](data/licenses/tencent/WeMM-Video-2B-NVFP4.txt) | - |
+| tencent | [WeMM-Video-2B-GGUF](https://huggingface.co/tencent/WeMM-Video-2B-GGUF) | apache-2.0 | [LICENSE](data/licenses/tencent/WeMM-Video-2B-GGUF.txt) | 2026-12-08 |
+| tencent | [WeMM-Video-2B-NVFP4](https://huggingface.co/tencent/WeMM-Video-2B-NVFP4) | apache-2.0 | [LICENSE](data/licenses/tencent/WeMM-Video-2B-NVFP4.txt) | 2026-12-08 |
 | tencent | [WePocketModel1.0-2B-MLX](https://huggingface.co/tencent/WePocketModel1.0-2B-MLX) | apache-2.0 | [LICENSE.txt](data/licenses/tencent/WePocketModel1.0-2B-MLX.txt) | - |
 | tencent | [WePocketModel1.0-4B-MLX](https://huggingface.co/tencent/WePocketModel1.0-4B-MLX) | apache-2.0 | [LICENSE.txt](data/licenses/tencent/WePocketModel1.0-4B-MLX.txt) | - |
 | tencent | [WeVisForensics](https://huggingface.co/tencent/WeVisForensics) | apache-2.0 | [LICENSE](data/licenses/tencent/WeVisForensics.txt) | - |

@@ -2590,24 +2590,24 @@
   "license_sha256": "270dcf9b25ead7332744e162fd24f599beae692055cd4b9a228988331bf6fe79"
  },
  "tencent/WeMM-Video-2B-GGUF": {
-  "changed": null,
+  "changed": "2026-12-08",
   "created": "2026-11-17",
   "first_seen": "2026-11-20",
   "gated": false,
   "license": "apache-2.0",
   "license_file": "LICENSE",
   "license_name": null,
-  "license_sha256": "bac4d42ddebadb11e405fc4de2335579e67676362ac870108012ab4899ef1e5b"
+  "license_sha256": "e838a72327862c29f585b6a5be697b93b1bd92f425b3ad93915f68be3d42263a"
  },
  "tencent/WeMM-Video-2B-NVFP4": {
-  "changed": null,
+  "changed": "2026-12-08",
   "created": "2026-11-17",
   "first_seen": "2026-11-20",
   "gated": false,
   "license": "apache-2.0",
   "license_file": "LICENSE",
   "license_name": null,
-  "license_sha256": "bac4d42ddebadb11e405fc4de2335579e67676362ac870108012ab4899ef1e5b"
+  "license_sha256": "e838a72327862c29f585b6a5be697b93b1bd92f425b3ad93915f68be3d42263a"
  },
  "tencent/WePocketModel1.0-2B-MLX": {
   "changed": null,
