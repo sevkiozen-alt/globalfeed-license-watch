@@ -489,6 +489,16 @@
   "license_name": null,
   "license_sha256": null
  },
+ "allenai/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026": {
+  "changed": null,
+  "created": "2026-12-06",
+  "first_seen": "2026-12-09",
+  "gated": false,
+  "license": null,
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
  "allenai/Molmo2-4B-tb": {
   "changed": null,
   "created": "2026-11-05",
@@ -565,6 +575,16 @@
   "first_seen": "2026-11-24",
   "gated": false,
   "license": "cc-by-nc-4.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "allenai/false-negative-filter": {
+  "changed": null,
+  "created": "2026-12-05",
+  "first_seen": "2026-12-09",
+  "gated": false,
+  "license": null,
   "license_file": null,
   "license_name": null,
   "license_sha256": null
@@ -663,6 +683,26 @@
   "changed": null,
   "created": "2023-02-16",
   "first_seen": "2026-11-04",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "allenai/specter3-large": {
+  "changed": null,
+  "created": "2026-12-04",
+  "first_seen": "2026-12-09",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "allenai/specter3-late": {
+  "changed": null,
+  "created": "2026-12-04",
+  "first_seen": "2026-12-09",
   "gated": false,
   "license": "apache-2.0",
   "license_file": null,
@@ -1085,6 +1125,16 @@
   "first_seen": "2026-11-04",
   "gated": false,
   "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "google/magenta-realtime-3": {
+  "changed": null,
+  "created": "2026-12-07",
+  "first_seen": "2026-12-09",
+  "gated": false,
+  "license": "cc-by-4.0",
   "license_file": null,
   "license_name": null,
   "license_sha256": null
@@ -1819,6 +1869,16 @@
   "license_name": null,
   "license_sha256": "f2c6c602815669d292889e5be8c802f2ed950653b77999b1584e8e6aed25d040"
  },
+ "nvidia/EgoHand-v2-EA": {
+  "changed": null,
+  "created": "2026-12-08",
+  "first_seen": "2026-12-09",
+  "gated": true,
+  "license": "other",
+  "license_file": null,
+  "license_name": "nvidia-software-and-model-evaluation-license",
+  "license_sha256": null
+ },
  "nvidia/Gemma-4-26B-A4B-NVFP4": {
   "changed": null,
   "created": "2026-05-01",
@@ -2033,6 +2093,16 @@
   "changed": null,
   "created": "2024-07-15",
   "first_seen": "2026-11-04",
+  "gated": false,
+  "license": "mit",
+  "license_file": "LICENSE",
+  "license_name": null,
+  "license_sha256": "90459cd52fc41bd723df7c0c76fac1e4dd60e6bfd644a7e2a93f325bed4f6d95"
+ },
+ "nvidia/bigvgan_v2_44khz_128band_512x": {
+  "changed": null,
+  "created": "2024-07-15",
+  "first_seen": "2026-12-09",
   "gated": false,
   "license": "mit",
   "license_file": "LICENSE",
@@ -2613,6 +2683,16 @@
   "changed": null,
   "created": "2026-11-25",
   "first_seen": "2026-11-25",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": "LICENSE.txt",
+  "license_name": null,
+  "license_sha256": "b43a7b5897a4ab81aa61a43b60494865e34308a2d55d3ba9edd5c8e39b247a56"
+ },
+ "tencent/WePocketModel1.0-2B-MLX-4bit": {
+  "changed": null,
+  "created": "2026-12-09",
+  "first_seen": "2026-12-09",
   "gated": false,
   "license": "apache-2.0",
   "license_file": "LICENSE.txt",

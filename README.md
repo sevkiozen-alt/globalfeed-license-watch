@@ -43,15 +43,17 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2026-12-08 · 274 models_
+_Last checked: 2026-12-09 · 282 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
 | allenai | [ACE2.5-ERA5](https://huggingface.co/allenai/ACE2.5-ERA5) | apache-2.0 | none | - |
 | allenai | [AstaBrief_8B_SFT](https://huggingface.co/allenai/AstaBrief_8B_SFT) | apache-2.0 | none | - |
 | allenai | [DR-Tulu2-4B](https://huggingface.co/allenai/DR-Tulu2-4B) | apache-2.0 | none | - |
+| allenai | [false-negative-filter](https://huggingface.co/allenai/false-negative-filter) | not set | none | - |
 | allenai | [HiRO-ACEv2](https://huggingface.co/allenai/HiRO-ACEv2) | apache-2.0 | none | - |
 | allenai | [LitAgent-Joint-SFT-9B-lg7eae-2n](https://huggingface.co/allenai/LitAgent-Joint-SFT-9B-lg7eae-2n) | not set | none | - |
+| allenai | [LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026](https://huggingface.co/allenai/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026) | not set | none | - |
 | allenai | [longformer-base-4096](https://huggingface.co/allenai/longformer-base-4096) | apache-2.0 | none | - |
 | allenai | [maniflow-tb](https://huggingface.co/allenai/maniflow-tb) | apache-2.0 | [LICENSE](data/licenses/allenai/maniflow-tb.txt) | - |
 | allenai | [Molmo2-4B-tb](https://huggingface.co/allenai/Molmo2-4B-tb) | apache-2.0 | none | - |
@@ -70,6 +72,8 @@ _Last checked: 2026-12-08 · 274 models_
 | allenai | [RoboTracker-Warp](https://huggingface.co/allenai/RoboTracker-Warp) | cc-by-nc-4.0 | none | - |
 | allenai | [scibert_scivocab_uncased](https://huggingface.co/allenai/scibert_scivocab_uncased) | not set | none | - |
 | allenai | [specter2_base](https://huggingface.co/allenai/specter2_base) | apache-2.0 | none | - |
+| allenai | [specter3-large](https://huggingface.co/allenai/specter3-large) | apache-2.0 | none | - |
+| allenai | [specter3-late](https://huggingface.co/allenai/specter3-late) | apache-2.0 | none | - |
 | allenai | [vernier](https://huggingface.co/allenai/vernier) | other (olmoearth-artifact-license) | [LICENSE](data/licenses/allenai/vernier.txt) | - |
 | allenai | [wildguard](https://huggingface.co/allenai/wildguard) | apache-2.0 | none | - |
 | baidu | [ERNIE-4.5-21B-A3B-PT](https://huggingface.co/baidu/ERNIE-4.5-21B-A3B-PT) | apache-2.0 | [LICENSE](data/licenses/baidu/ERNIE-4.5-21B-A3B-PT.txt) | - |
@@ -123,6 +127,7 @@ _Last checked: 2026-12-08 · 274 models_
 | google | [gemma-4-31B-it](https://huggingface.co/google/gemma-4-31B-it) | apache-2.0 | none | - |
 | google | [gemma-4-E4B-it](https://huggingface.co/google/gemma-4-E4B-it) | apache-2.0 | none | - |
 | google | [gnm-v3](https://huggingface.co/google/gnm-v3) | apache-2.0 | none | - |
+| google | [magenta-realtime-3](https://huggingface.co/google/magenta-realtime-3) | cc-by-4.0 | none | - |
 | google | [medgemma-2-26B-A4B-it](https://huggingface.co/google/medgemma-2-26B-A4B-it) | other (health-ai-developer-foundations) | none | - |
 | google | [medgemma-2-E4B-it](https://huggingface.co/google/medgemma-2-E4B-it) | other (health-ai-developer-foundations) | none | - |
 | google | [timesfm-3.0-pytorch](https://huggingface.co/google/timesfm-3.0-pytorch) | other (timesfm-non-commercial-license-v1.0) | [LICENSE](data/licenses/google/timesfm-3.0-pytorch.txt) | - |
@@ -213,10 +218,12 @@ _Last checked: 2026-12-08 · 274 models_
 | nvidia | [Alpamayo2-Edge-Robotics](https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics) | other (nvidia-oneway-noncommercial) | none | - |
 | nvidia | [asenavln-4b](https://huggingface.co/nvidia/asenavln-4b) | other (nvidia-oneway-noncommercial) | [LICENSE](data/licenses/nvidia/asenavln-4b.txt) | - |
 | nvidia | [bigvgan_v2_22khz_80band_256x](https://huggingface.co/nvidia/bigvgan_v2_22khz_80band_256x) | mit | [LICENSE](data/licenses/nvidia/bigvgan_v2_22khz_80band_256x.txt) | - |
+| nvidia | [bigvgan_v2_44khz_128band_512x](https://huggingface.co/nvidia/bigvgan_v2_44khz_128band_512x) | mit | [LICENSE](data/licenses/nvidia/bigvgan_v2_44khz_128band_512x.txt) | - |
 | nvidia | [CodonFM-Encodon-5B-CDWT-v1](https://huggingface.co/nvidia/CodonFM-Encodon-5B-CDWT-v1) | other (nvidia-open-model-license) | none | - |
 | nvidia | [CodonFM-Encodon-5B-v1](https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1) | other (nvidia-open-model-license) | none | - |
 | nvidia | [Cosmos3-Nano](https://huggingface.co/nvidia/Cosmos3-Nano) | other (openmdw1.1-license) | none | - |
 | nvidia | [DeepSeek-V4.1-Flash-1017-NVFP4](https://huggingface.co/nvidia/DeepSeek-V4.1-Flash-1017-NVFP4) | mit | [LICENSE](data/licenses/nvidia/DeepSeek-V4.1-Flash-1017-NVFP4.txt) | - |
+| nvidia | [EgoHand-v2-EA](https://huggingface.co/nvidia/EgoHand-v2-EA) | other (nvidia-software-and-model-evaluation-license) | none | - |
 | nvidia | [failure-gen-yam-bimanual-inference](https://huggingface.co/nvidia/failure-gen-yam-bimanual-inference) | not set | [LICENSE-DATA.md](data/licenses/nvidia/failure-gen-yam-bimanual-inference.txt) | - |
 | nvidia | [Gemma-4-26B-A4B-NVFP4](https://huggingface.co/nvidia/Gemma-4-26B-A4B-NVFP4) | apache-2.0 (apache-license-2.0) | none | - |
 | nvidia | [InternVideo2-CLIP-anomaly-detection](https://huggingface.co/nvidia/InternVideo2-CLIP-anomaly-detection) | other (nvidia-internal-scientific-research-and-development-model-license) | none | - |
@@ -309,6 +316,7 @@ _Last checked: 2026-12-08 · 274 models_
 | tencent | [WeMM-Video-2B-GGUF](https://huggingface.co/tencent/WeMM-Video-2B-GGUF) | apache-2.0 | [LICENSE](data/licenses/tencent/WeMM-Video-2B-GGUF.txt) | 2026-12-08 |
 | tencent | [WeMM-Video-2B-NVFP4](https://huggingface.co/tencent/WeMM-Video-2B-NVFP4) | apache-2.0 | [LICENSE](data/licenses/tencent/WeMM-Video-2B-NVFP4.txt) | 2026-12-08 |
 | tencent | [WePocketModel1.0-2B-MLX](https://huggingface.co/tencent/WePocketModel1.0-2B-MLX) | apache-2.0 | [LICENSE.txt](data/licenses/tencent/WePocketModel1.0-2B-MLX.txt) | - |
+| tencent | [WePocketModel1.0-2B-MLX-4bit](https://huggingface.co/tencent/WePocketModel1.0-2B-MLX-4bit) | apache-2.0 | [LICENSE.txt](data/licenses/tencent/WePocketModel1.0-2B-MLX-4bit.txt) | - |
 | tencent | [WePocketModel1.0-4B-MLX](https://huggingface.co/tencent/WePocketModel1.0-4B-MLX) | apache-2.0 | [LICENSE.txt](data/licenses/tencent/WePocketModel1.0-4B-MLX.txt) | - |
 | tencent | [WeVisForensics](https://huggingface.co/tencent/WeVisForensics) | apache-2.0 | [LICENSE](data/licenses/tencent/WeVisForensics.txt) | - |
 | tencent | [WeVisOne-VL-2B](https://huggingface.co/tencent/WeVisOne-VL-2B) | apache-2.0 | [LICENSE](data/licenses/tencent/WeVisOne-VL-2B.txt) | - |
