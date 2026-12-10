@@ -1689,6 +1689,16 @@
   "license_name": null,
   "license_sha256": null
  },
+ "mistralai/Mistral-7B-v0.3": {
+  "changed": null,
+  "created": "2024-05-22",
+  "first_seen": "2026-12-10",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
  "mistralai/Mistral-Large-4-1T-A52B-NVFP4": {
   "changed": null,
   "created": "2026-10-15",
@@ -2658,6 +2668,36 @@
   "license_file": "LICENSE",
   "license_name": null,
   "license_sha256": "270dcf9b25ead7332744e162fd24f599beae692055cd4b9a228988331bf6fe79"
+ },
+ "tencent/WeMM-Embedding-2B-GGUF": {
+  "changed": null,
+  "created": "2026-12-07",
+  "first_seen": "2026-12-10",
+  "gated": false,
+  "license": "other",
+  "license_file": "LICENSE",
+  "license_name": "apache-2.0",
+  "license_sha256": "e87f02efc35e9bdde65c8cd5cfa26fbd3a8dcb209c5b82ed91b274b2ff643b53"
+ },
+ "tencent/WeMM-Embedding-4B-GGUF": {
+  "changed": null,
+  "created": "2026-12-07",
+  "first_seen": "2026-12-10",
+  "gated": false,
+  "license": "other",
+  "license_file": "LICENSE",
+  "license_name": "apache-2.0",
+  "license_sha256": "f0d0dad40901290d9b25a37e3b25c317b627001178aa1dd0b8963ee3ba5181e3"
+ },
+ "tencent/WeMM-Embedding-9B-GGUF": {
+  "changed": null,
+  "created": "2026-12-07",
+  "first_seen": "2026-12-10",
+  "gated": false,
+  "license": "other",
+  "license_file": "LICENSE",
+  "license_name": "apache-2.0",
+  "license_sha256": "fa04f82cdc245f149911d81176ecef0bf5b59375d03b142db438f2d2c3401ff8"
  },
  "tencent/WeMM-Video-2B-GGUF": {
   "changed": "2026-12-08",

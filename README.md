@@ -43,7 +43,7 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2026-12-09 · 282 models_
+_Last checked: 2026-12-10 · 286 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
@@ -202,6 +202,7 @@ _Last checked: 2026-12-09 · 282 models_
 | mistralai | [Mistral-7B-Instruct-v0.2](https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.2) | apache-2.0 | none | - |
 | mistralai | [Mistral-7B-Instruct-v0.3](https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3) | apache-2.0 | none | - |
 | mistralai | [Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1) | apache-2.0 | none | - |
+| mistralai | [Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3) | apache-2.0 | none | - |
 | mistralai | [Mistral-Large-4-1T-A52B-NVFP4](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B-NVFP4) | other | [LICENSE](data/licenses/mistralai/Mistral-Large-4-1T-A52B-NVFP4.txt) | - |
 | mistralai | [Mistral-Multimodal-Embed-1B](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) | apache-2.0 | [LICENSE](data/licenses/mistralai/Mistral-Multimodal-Embed-1B.txt) | - |
 | mistralai | [Timestral-123M](https://huggingface.co/mistralai/Timestral-123M) | other | [LICENSE](data/licenses/mistralai/Timestral-123M.txt) | - |
@@ -313,6 +314,9 @@ _Last checked: 2026-12-09 · 282 models_
 | tencent | [WeMM-Ecom-35B-A3B-GPTQ](https://huggingface.co/tencent/WeMM-Ecom-35B-A3B-GPTQ) | apache-2.0 | [LICENSE](data/licenses/tencent/WeMM-Ecom-35B-A3B-GPTQ.txt) | - |
 | tencent | [WeMM-Ecom-4B-GPTQ](https://huggingface.co/tencent/WeMM-Ecom-4B-GPTQ) | apache-2.0 | [LICENSE](data/licenses/tencent/WeMM-Ecom-4B-GPTQ.txt) | - |
 | tencent | [WeMM-Ecom-9B-GPTQ](https://huggingface.co/tencent/WeMM-Ecom-9B-GPTQ) | apache-2.0 | [LICENSE](data/licenses/tencent/WeMM-Ecom-9B-GPTQ.txt) | - |
+| tencent | [WeMM-Embedding-2B-GGUF](https://huggingface.co/tencent/WeMM-Embedding-2B-GGUF) | other (apache-2.0) | [LICENSE](data/licenses/tencent/WeMM-Embedding-2B-GGUF.txt) | - |
+| tencent | [WeMM-Embedding-4B-GGUF](https://huggingface.co/tencent/WeMM-Embedding-4B-GGUF) | other (apache-2.0) | [LICENSE](data/licenses/tencent/WeMM-Embedding-4B-GGUF.txt) | - |
+| tencent | [WeMM-Embedding-9B-GGUF](https://huggingface.co/tencent/WeMM-Embedding-9B-GGUF) | other (apache-2.0) | [LICENSE](data/licenses/tencent/WeMM-Embedding-9B-GGUF.txt) | - |
 | tencent | [WeMM-Video-2B-GGUF](https://huggingface.co/tencent/WeMM-Video-2B-GGUF) | apache-2.0 | [LICENSE](data/licenses/tencent/WeMM-Video-2B-GGUF.txt) | 2026-12-08 |
 | tencent | [WeMM-Video-2B-NVFP4](https://huggingface.co/tencent/WeMM-Video-2B-NVFP4) | apache-2.0 | [LICENSE](data/licenses/tencent/WeMM-Video-2B-NVFP4.txt) | 2026-12-08 |
 | tencent | [WePocketModel1.0-2B-MLX](https://huggingface.co/tencent/WePocketModel1.0-2B-MLX) | apache-2.0 | [LICENSE.txt](data/licenses/tencent/WePocketModel1.0-2B-MLX.txt) | - |
