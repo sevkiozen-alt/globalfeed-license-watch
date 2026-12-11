@@ -43,7 +43,7 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2026-12-10 · 286 models_
+_Last checked: 2026-12-11 · 293 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
@@ -99,6 +99,7 @@ _Last checked: 2026-12-10 · 286 models_
 | black-forest-labs | [FLUX.2-klein-4b-fp8](https://huggingface.co/black-forest-labs/FLUX.2-klein-4b-fp8) | apache-2.0 | [LICENSE.md](data/licenses/black-forest-labs/FLUX.2-klein-4b-fp8.txt) | - |
 | black-forest-labs | [FLUX.2-klein-base-4B](https://huggingface.co/black-forest-labs/FLUX.2-klein-base-4B) | apache-2.0 | [LICENSE.md](data/licenses/black-forest-labs/FLUX.2-klein-base-4B.txt) | - |
 | black-forest-labs | [hf-spaces-moderation-client](https://huggingface.co/black-forest-labs/hf-spaces-moderation-client) | not set | none | - |
+| ByteDance-Seed | [academic-ds-9B](https://huggingface.co/ByteDance-Seed/academic-ds-9B) | apache-2.0 | [LICENSE](data/licenses/ByteDance-Seed/academic-ds-9B.txt) | - |
 | ByteDance-Seed | [Cola2](https://huggingface.co/ByteDance-Seed/Cola2) | not set | none | - |
 | ByteDance-Seed | [Cross-Layer-TopK-CLT](https://huggingface.co/ByteDance-Seed/Cross-Layer-TopK-CLT) | apache-2.0 | [LICENSE](data/licenses/ByteDance-Seed/Cross-Layer-TopK-CLT.txt) | - |
 | ByteDance-Seed | [GenFirst](https://huggingface.co/ByteDance-Seed/GenFirst) | cc-by-nc-4.0 | [LICENSE](data/licenses/ByteDance-Seed/GenFirst.txt) | - |
@@ -178,6 +179,10 @@ _Last checked: 2026-12-10 · 286 models_
 | microsoft | [Florence-2-base](https://huggingface.co/microsoft/Florence-2-base) | mit | [LICENSE](data/licenses/microsoft/Florence-2-base.txt) | - |
 | microsoft | [Mage-VL-Cowork](https://huggingface.co/microsoft/Mage-VL-Cowork) | apache-2.0 | [LICENSE](data/licenses/microsoft/Mage-VL-Cowork.txt) | - |
 | microsoft | [mdeberta-v3-base](https://huggingface.co/microsoft/mdeberta-v3-base) | mit | none | - |
+| microsoft | [moge-2-vitb-normal](https://huggingface.co/microsoft/moge-2-vitb-normal) | cc-by-nc-sa-4.0 | none | - |
+| microsoft | [moge-2-vitl](https://huggingface.co/microsoft/moge-2-vitl) | cc-by-nc-sa-4.0 | none | - |
+| microsoft | [moge-2-vitl-normal](https://huggingface.co/microsoft/moge-2-vitl-normal) | cc-by-nc-sa-4.0 | none | - |
+| microsoft | [moge-2-vits-normal](https://huggingface.co/microsoft/moge-2-vits-normal) | cc-by-nc-sa-4.0 | none | - |
 | microsoft | [scFM-dataselection](https://huggingface.co/microsoft/scFM-dataselection) | mit | [LICENSE](data/licenses/microsoft/scFM-dataselection.txt) | - |
 | microsoft | [Sentiment-Analysis-7B](https://huggingface.co/microsoft/Sentiment-Analysis-7B) | mit | none | - |
 | microsoft | [Sico-GUI-0.8B](https://huggingface.co/microsoft/Sico-GUI-0.8B) | mit | none | - |
@@ -240,6 +245,7 @@ _Last checked: 2026-12-10 · 286 models_
 | nvidia | [Nemotron-3.5-Rerank-1B-NVFP4](https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-NVFP4) | other (openmdw-1.1) | [LICENSE](data/licenses/nvidia/Nemotron-3.5-Rerank-1B-NVFP4.txt) | - |
 | nvidia | [Nemotron-Labs-Sigma-distill-8B-nfe16](https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe16) | other (nvidia-nemotron-open-model-license) | none | - |
 | nvidia | [Nemotron-Labs-Sigma-distill-spec-3B](https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-spec-3B) | other (nvidia-nemotron-open-model-license) | none | - |
+| nvidia | [NV-KERMT-70M-v2-1](https://huggingface.co/nvidia/NV-KERMT-70M-v2-1) | other (nvidia-open-model-agreement) | [LICENSE](data/licenses/nvidia/NV-KERMT-70M-v2-1.txt) | - |
 | nvidia | [NVIDIA-Nemotron-3-Nano-30B-A3B-BF16](https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16) | other (nvidia-nemotron-open-model-license) | none | - |
 | nvidia | [NVIDIA-Nemotron-3-Nano-4B-BF16](https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16) | other (nvidia-nemotron-open-model-license) | LICENSE | - |
 | nvidia | [Qwen3.5-0.8B-Qwen3.8-27B-Draft](https://huggingface.co/nvidia/Qwen3.5-0.8B-Qwen3.8-27B-Draft) | other (nvidia-open-model-agreement) | none | - |
@@ -263,6 +269,7 @@ _Last checked: 2026-12-10 · 286 models_
 | Qwen | [Qwen3-14B](https://huggingface.co/Qwen/Qwen3-14B) | apache-2.0 | [LICENSE](data/licenses/Qwen/Qwen3-14B.txt) | - |
 | Qwen | [Qwen3-4B](https://huggingface.co/Qwen/Qwen3-4B) | apache-2.0 | [LICENSE](data/licenses/Qwen/Qwen3-4B.txt) | - |
 | Qwen | [Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) | apache-2.0 | [LICENSE](data/licenses/Qwen/Qwen3-4B-Instruct-2507.txt) | - |
+| Qwen | [Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B) | apache-2.0 | [LICENSE](data/licenses/Qwen/Qwen3-8B.txt) | - |
 | Qwen | [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B) | apache-2.0 | none | - |
 | Qwen | [Qwen3-VL-8B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct) | apache-2.0 | none | - |
 | Qwen | [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | apache-2.0 | [LICENSE](data/licenses/Qwen/Qwen3.8-27B.txt) | - |

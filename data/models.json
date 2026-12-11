@@ -109,6 +109,16 @@
   "license_name": null,
   "license_sha256": null
  },
+ "ByteDance-Seed/academic-ds-9B": {
+  "changed": null,
+  "created": "2025-04-09",
+  "first_seen": "2026-12-11",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": "LICENSE",
+  "license_name": null,
+  "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+ },
  "LiquidAI/LFM2.5-2.6B-GGUF": {
   "changed": null,
   "created": "2026-08-01",
@@ -373,6 +383,16 @@
   "changed": null,
   "created": "2025-08-05",
   "first_seen": "2026-11-22",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": "LICENSE",
+  "license_name": null,
+  "license_sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e"
+ },
+ "Qwen/Qwen3-8B": {
+  "changed": null,
+  "created": "2025-04-27",
+  "first_seen": "2026-12-11",
   "gated": false,
   "license": "apache-2.0",
   "license_file": "LICENSE",
@@ -1619,6 +1639,46 @@
   "license_name": null,
   "license_sha256": null
  },
+ "microsoft/moge-2-vitb-normal": {
+  "changed": null,
+  "created": "2026-12-11",
+  "first_seen": "2026-12-11",
+  "gated": false,
+  "license": "cc-by-nc-sa-4.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "microsoft/moge-2-vitl": {
+  "changed": null,
+  "created": "2026-12-11",
+  "first_seen": "2026-12-11",
+  "gated": false,
+  "license": "cc-by-nc-sa-4.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "microsoft/moge-2-vitl-normal": {
+  "changed": null,
+  "created": "2026-12-11",
+  "first_seen": "2026-12-11",
+  "gated": false,
+  "license": "cc-by-nc-sa-4.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "microsoft/moge-2-vits-normal": {
+  "changed": null,
+  "created": "2026-12-11",
+  "first_seen": "2026-12-11",
+  "gated": false,
+  "license": "cc-by-nc-sa-4.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
  "microsoft/scFM-dataselection": {
   "changed": null,
   "created": "2026-10-16",
@@ -1881,7 +1941,7 @@
  },
  "nvidia/EgoHand-v2-EA": {
   "changed": null,
-  "created": "2026-12-08",
+  "created": "2026-12-11",
   "first_seen": "2026-12-09",
   "gated": true,
   "license": "other",
@@ -1988,6 +2048,16 @@
   "license_file": null,
   "license_name": null,
   "license_sha256": null
+ },
+ "nvidia/NV-KERMT-70M-v2-1": {
+  "changed": null,
+  "created": "2026-12-11",
+  "first_seen": "2026-12-11",
+  "gated": false,
+  "license": "other",
+  "license_file": "LICENSE",
+  "license_name": "nvidia-open-model-agreement",
+  "license_sha256": "c791ff27ad922c964dc029ef9ef471fd38fd46e116cb87cd596a84fdd0f93066"
  },
  "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16": {
   "changed": null,
