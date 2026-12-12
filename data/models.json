@@ -1449,6 +1449,16 @@
   "license_name": "llama4",
   "license_sha256": "73755cee886613ae3135140882289e0a4955d5f0e90f8b1c1ffc962aa9082917"
  },
+ "meta-llama/Meta-Llama-3-8B-Instruct": {
+  "changed": null,
+  "created": "2024-04-17",
+  "first_seen": "2026-12-12",
+  "gated": true,
+  "license": "llama3",
+  "license_file": "LICENSE",
+  "license_name": null,
+  "license_sha256": "475211637354ce4c14b9c3dacccbefbaba735fe1b0db97d6c4fd11cd1356819f"
+ },
  "meta-llama/Prompt-Guard-86M": {
   "changed": null,
   "created": "2024-07-21",

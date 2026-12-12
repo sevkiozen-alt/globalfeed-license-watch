@@ -43,7 +43,7 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2026-12-11 · 293 models_
+_Last checked: 2026-12-12 · 294 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
@@ -168,6 +168,7 @@ _Last checked: 2026-12-11 · 293 models_
 | meta-llama | [Llama-Guard-4-12B](https://huggingface.co/meta-llama/Llama-Guard-4-12B) | other (llama4) | [LICENSE](data/licenses/meta-llama/Llama-Guard-4-12B.txt) | - |
 | meta-llama | [Llama-Prompt-Guard-2-22M](https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-22M) | other (llama4) | [LICENSE](data/licenses/meta-llama/Llama-Prompt-Guard-2-22M.txt) | - |
 | meta-llama | [Llama-Prompt-Guard-2-86M](https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M) | other (llama4) | [LICENSE](data/licenses/meta-llama/Llama-Prompt-Guard-2-86M.txt) | - |
+| meta-llama | [Meta-Llama-3-8B-Instruct](https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct) | llama3 | [LICENSE](data/licenses/meta-llama/Meta-Llama-3-8B-Instruct.txt) | - |
 | meta-llama | [Prompt-Guard-86M](https://huggingface.co/meta-llama/Prompt-Guard-86M) | llama3.1 | [LICENSE](data/licenses/meta-llama/Prompt-Guard-86M.txt) | - |
 | microsoft | [Aion-1.0-Instruct-2.3B](https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B) | mit | [LICENSE](data/licenses/microsoft/Aion-1.0-Instruct-2.3B.txt) | - |
 | microsoft | [Aion-1.0-Instruct-2.3B-ONNX-WebGPU](https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B-ONNX-WebGPU) | mit | [LICENSE](data/licenses/microsoft/Aion-1.0-Instruct-2.3B-ONNX-WebGPU.txt) | - |
