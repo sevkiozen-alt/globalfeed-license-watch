@@ -43,7 +43,7 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2026-12-12 · 294 models_
+_Last checked: 2026-12-13 · 295 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
@@ -262,6 +262,7 @@ _Last checked: 2026-12-12 · 294 models_
 | openai | [privacy-filter](https://huggingface.co/openai/privacy-filter) | apache-2.0 | none | - |
 | openai | [whisper-base](https://huggingface.co/openai/whisper-base) | apache-2.0 | none | - |
 | openai | [whisper-large-v3-turbo](https://huggingface.co/openai/whisper-large-v3-turbo) | mit | none | - |
+| openai | [whisper-small](https://huggingface.co/openai/whisper-small) | apache-2.0 | none | - |
 | Qwen | [Qwen-Image-2.1](https://huggingface.co/Qwen/Qwen-Image-2.1) | other (qwen-research) | [LICENSE](data/licenses/Qwen/Qwen-Image-2.1.txt) | - |
 | Qwen | [Qwen-Image-2.1-PE-I2I](https://huggingface.co/Qwen/Qwen-Image-2.1-PE-I2I) | other (qwen-research) | [LICENSE](data/licenses/Qwen/Qwen-Image-2.1-PE-I2I.txt) | - |
 | Qwen | [Qwen-Image-2.1-PE-T2I](https://huggingface.co/Qwen/Qwen-Image-2.1-PE-T2I) | other (qwen-research) | [LICENSE](data/licenses/Qwen/Qwen-Image-2.1-PE-T2I.txt) | - |

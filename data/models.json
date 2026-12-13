@@ -2299,6 +2299,16 @@
   "license_name": null,
   "license_sha256": null
  },
+ "openai/whisper-small": {
+  "changed": null,
+  "created": "2022-09-26",
+  "first_seen": "2026-12-13",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
  "stabilityai/SAME-L": {
   "changed": null,
   "created": "2026-05-17",
