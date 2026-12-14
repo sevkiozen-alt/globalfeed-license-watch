@@ -43,7 +43,7 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2026-12-13 · 295 models_
+_Last checked: 2026-12-14 · 296 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
@@ -121,6 +121,7 @@ _Last checked: 2026-12-13 · 295 models_
 | deepseek-ai | [DeepSeek-V4-Pro-0813](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813) | mit | [LICENSE](data/licenses/deepseek-ai/DeepSeek-V4-Pro-0813.txt) | - |
 | deepseek-ai | [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) | mit | [LICENSE](data/licenses/deepseek-ai/DeepSeek-V4.1-Flash.txt) | - |
 | deepseek-ai | [DeepSeek-V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) | mit | [LICENSE](data/licenses/deepseek-ai/DeepSeek-V4.1-Flash-1017.txt) | - |
+| deepseek-ai | [DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | mit | [LICENSE](data/licenses/deepseek-ai/DeepSeek-V4.1-Flash-1214.txt) | - |
 | google | [cellgemma-e4b](https://huggingface.co/google/cellgemma-e4b) | apache-2.0 | none | - |
 | google | [electra-base-discriminator](https://huggingface.co/google/electra-base-discriminator) | apache-2.0 | none | - |
 | google | [embeddinggemma-2](https://huggingface.co/google/embeddinggemma-2) | apache-2.0 | none | - |
