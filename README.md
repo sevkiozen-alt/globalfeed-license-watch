@@ -43,7 +43,7 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2026-12-14 · 296 models_
+_Last checked: 2026-12-16 · 301 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
@@ -66,6 +66,7 @@ _Last checked: 2026-12-14 · 296 models_
 | allenai | [Olmo-3-7B-Instruct](https://huggingface.co/allenai/Olmo-3-7B-Instruct) | apache-2.0 | none | - |
 | allenai | [olmOCR-2-7B-1025-FP8](https://huggingface.co/allenai/olmOCR-2-7B-1025-FP8) | apache-2.0 | none | - |
 | allenai | [olmOCR-7B-0825-FP8](https://huggingface.co/allenai/olmOCR-7B-0825-FP8) | apache-2.0 | none | - |
+| allenai | [OLMoE-1B-7B-0125-Instruct](https://huggingface.co/allenai/OLMoE-1B-7B-0125-Instruct) | apache-2.0 | none | - |
 | allenai | [OlmoEarth-v1_2-FT-LFMC-Base](https://huggingface.co/allenai/OlmoEarth-v1_2-FT-LFMC-Base) | other (olmoearth-artifact-license) | [LICENSE.txt](data/licenses/allenai/OlmoEarth-v1_2-FT-LFMC-Base.txt) | - |
 | allenai | [OlmoEarth-v1_3-Base](https://huggingface.co/allenai/OlmoEarth-v1_3-Base) | other | [LICENSE.txt](data/licenses/allenai/OlmoEarth-v1_3-Base.txt) | - |
 | allenai | [RoboTracker](https://huggingface.co/allenai/RoboTracker) | apache-2.0 | none | - |
@@ -224,6 +225,7 @@ _Last checked: 2026-12-14 · 296 models_
 | moonshotai | [Kimi-K3](https://huggingface.co/moonshotai/Kimi-K3) | other (kimi-k3) | [LICENSE](data/licenses/moonshotai/Kimi-K3.txt) | - |
 | moonshotai | [Kimi-K3.1-Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) | other (kimi-k3.1-pro) | [LICENSE](data/licenses/moonshotai/Kimi-K3.1-Pro.txt) | - |
 | nvidia | [Alpamayo2-Edge-Robotics](https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics) | other (nvidia-oneway-noncommercial) | none | - |
+| nvidia | [Amazon-FMR-Ergo-NVFP4](https://huggingface.co/nvidia/Amazon-FMR-Ergo-NVFP4) | other (amazon-ergo-open-weights) | none | - |
 | nvidia | [asenavln-4b](https://huggingface.co/nvidia/asenavln-4b) | other (nvidia-oneway-noncommercial) | [LICENSE](data/licenses/nvidia/asenavln-4b.txt) | - |
 | nvidia | [bigvgan_v2_22khz_80band_256x](https://huggingface.co/nvidia/bigvgan_v2_22khz_80band_256x) | mit | [LICENSE](data/licenses/nvidia/bigvgan_v2_22khz_80band_256x.txt) | - |
 | nvidia | [bigvgan_v2_44khz_128band_512x](https://huggingface.co/nvidia/bigvgan_v2_44khz_128band_512x) | mit | [LICENSE](data/licenses/nvidia/bigvgan_v2_44khz_128band_512x.txt) | - |
@@ -254,6 +256,8 @@ _Last checked: 2026-12-14 · 296 models_
 | nvidia | [Qwen3.5-4B-Qwen3.8-27B-Draft](https://huggingface.co/nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft) | other (nvidia-open-model-agreement) | none | - |
 | nvidia | [Qwen3.6-35B-A3B-NVFP4](https://huggingface.co/nvidia/Qwen3.6-35B-A3B-NVFP4) | apache-2.0 | none | - |
 | nvidia | [Qwen3.8-Flash-Next-NVFP4-QAD](https://huggingface.co/nvidia/Qwen3.8-Flash-Next-NVFP4-QAD) | other (nvidia-open-model-license) | [LICENSE](data/licenses/nvidia/Qwen3.8-Flash-Next-NVFP4-QAD.txt) | - |
+| nvidia | [Qwen4-35B-A3B-NVFP4](https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4) | apache-2.0 | [LICENSE](data/licenses/nvidia/Qwen4-35B-A3B-NVFP4.txt) | - |
+| nvidia | [scenefields](https://huggingface.co/nvidia/scenefields) | other (nvidia-open-model-license) | LICENSE | - |
 | openai | [circuit-sparsity](https://huggingface.co/openai/circuit-sparsity) | apache-2.0 | [LICENSE.MD](data/licenses/openai/circuit-sparsity.txt) | - |
 | openai | [clip-vit-base-patch32](https://huggingface.co/openai/clip-vit-base-patch32) | not set | none | - |
 | openai | [clip-vit-large-patch14](https://huggingface.co/openai/clip-vit-large-patch14) | not set | none | - |
@@ -316,6 +320,7 @@ _Last checked: 2026-12-14 · 296 models_
 | tencent | [Hy4-flash-base](https://huggingface.co/tencent/Hy4-flash-base) | other (tencent-hy-license) | [LICENSE](data/licenses/tencent/Hy4-flash-base.txt) | - |
 | tencent | [Hy4-flash-FP8](https://huggingface.co/tencent/Hy4-flash-FP8) | other (tencent-hy-license) | [LICENSE](data/licenses/tencent/Hy4-flash-FP8.txt) | - |
 | tencent | [Hy4-FP8](https://huggingface.co/tencent/Hy4-FP8) | other (tencent-hy-license) | [LICENSE](data/licenses/tencent/Hy4-FP8.txt) | - |
+| tencent | [LIVoice-Simul-4B](https://huggingface.co/tencent/LIVoice-Simul-4B) | apache-2.0 | [LICENSE](data/licenses/tencent/LIVoice-Simul-4B.txt) | - |
 | tencent | [OmniEVIE-4B](https://huggingface.co/tencent/OmniEVIE-4B) | apache-2.0 | [LICENSE.txt](data/licenses/tencent/OmniEVIE-4B.txt) | - |
 | tencent | [Qwen3.8-27B-DSpine-b16](https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16) | apache-2.0 | [LICENSE](data/licenses/tencent/Qwen3.8-27B-DSpine-b16.txt) | - |
 | tencent | [Tencent-Yuanbao-Reranker-v1.5-0.4B](https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B) | other (tencent-yuanbao-reranker-license) | [LICENSE](data/licenses/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B.txt) | - |

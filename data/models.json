@@ -549,6 +549,16 @@
   "license_name": null,
   "license_sha256": null
  },
+ "allenai/OLMoE-1B-7B-0125-Instruct": {
+  "changed": null,
+  "created": "2025-01-27",
+  "first_seen": "2026-12-16",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
  "allenai/Olmo-3-7B-Instruct": {
   "changed": null,
   "created": "2025-11-19",
@@ -1919,6 +1929,16 @@
   "license_name": "nvidia-oneway-noncommercial",
   "license_sha256": null
  },
+ "nvidia/Amazon-FMR-Ergo-NVFP4": {
+  "changed": null,
+  "created": "2026-12-11",
+  "first_seen": "2026-12-16",
+  "gated": false,
+  "license": "other",
+  "license_file": null,
+  "license_name": "amazon-ergo-open-weights",
+  "license_sha256": null
+ },
  "nvidia/CodonFM-Encodon-5B-CDWT-v1": {
   "changed": null,
   "created": "2026-11-25",
@@ -2179,6 +2199,16 @@
   "license_name": "nvidia-open-model-license",
   "license_sha256": "a0dc422560841fd68e06d974907f8b4c709bca44a67daad2b528437bdf676c08"
  },
+ "nvidia/Qwen4-35B-A3B-NVFP4": {
+  "changed": null,
+  "created": "2026-12-14",
+  "first_seen": "2026-12-16",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": "LICENSE",
+  "license_name": null,
+  "license_sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a"
+ },
  "nvidia/asenavln-4b": {
   "changed": null,
   "created": "2026-12-02",
@@ -2218,6 +2248,16 @@
   "license_file": "LICENSE-DATA.md",
   "license_name": null,
   "license_sha256": "1d901210abb3a26a99745a03e2e618dd8f6f5e7da7b1064353cecbe89df43589"
+ },
+ "nvidia/scenefields": {
+  "changed": null,
+  "created": "2026-12-12",
+  "first_seen": "2026-12-16",
+  "gated": false,
+  "license": "other",
+  "license_file": "LICENSE",
+  "license_name": "nvidia-open-model-license",
+  "license_sha256": null
  },
  "openai/circuit-sparsity": {
   "changed": null,
@@ -2688,6 +2728,16 @@
   "license_file": "LICENSE",
   "license_name": "tencent-hy-license",
   "license_sha256": "52755a6786f2f4b83b48cd7246aa9e34f7aac98563e4e60808ab02390799fdbd"
+ },
+ "tencent/LIVoice-Simul-4B": {
+  "changed": null,
+  "created": "2026-12-14",
+  "first_seen": "2026-12-16",
+  "gated": true,
+  "license": "apache-2.0",
+  "license_file": "LICENSE",
+  "license_name": null,
+  "license_sha256": "75767c818c0001d02981494351c9b07a626f341bd71b35cd84f72eaedacfc1da"
  },
  "tencent/OmniEVIE-4B": {
   "changed": null,
