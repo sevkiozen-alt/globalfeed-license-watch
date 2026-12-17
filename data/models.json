@@ -609,6 +609,16 @@
   "license_name": null,
   "license_sha256": null
  },
+ "allenai/SamudrACE2-CM4": {
+  "changed": null,
+  "created": "2026-12-16",
+  "first_seen": "2026-12-17",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
  "allenai/false-negative-filter": {
   "changed": null,
   "created": "2026-12-05",
@@ -638,6 +648,36 @@
   "license_file": "LICENSE",
   "license_name": null,
   "license_sha256": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c"
+ },
+ "allenai/molmoweb2_2B": {
+  "changed": null,
+  "created": "2026-12-12",
+  "first_seen": "2026-12-17",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "allenai/molmoweb2_2B_stage1": {
+  "changed": null,
+  "created": "2026-12-12",
+  "first_seen": "2026-12-17",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "allenai/molmoweb2_2B_stage2": {
+  "changed": null,
+  "created": "2026-12-12",
+  "first_seen": "2026-12-17",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
  },
  "allenai/molmoweb2_4B": {
   "changed": null,
@@ -1153,6 +1193,36 @@
   "changed": null,
   "created": "2026-03-02",
   "first_seen": "2026-11-09",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "google/glr-v4": {
+  "changed": null,
+  "created": "2026-12-16",
+  "first_seen": "2026-12-17",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "google/gmr-v4": {
+  "changed": null,
+  "created": "2026-12-16",
+  "first_seen": "2026-12-17",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "google/gnm-expression-mapper-v4": {
+  "changed": null,
+  "created": "2026-12-16",
+  "first_seen": "2026-12-17",
   "gated": false,
   "license": "apache-2.0",
   "license_file": null,
@@ -2750,14 +2820,14 @@
   "license_sha256": "a5e9e8d6ec940b3c936f3cec9d47e2ec7220b32c8a7d4b27e42ef85900d3ae15"
  },
  "tencent/Qwen3.8-27B-DSpine-b16": {
-  "changed": null,
+  "changed": "2026-12-17",
   "created": "2026-11-07",
   "first_seen": "2026-11-08",
   "gated": false,
   "license": "apache-2.0",
   "license_file": "LICENSE",
   "license_name": null,
-  "license_sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a"
+  "license_sha256": "9e59c3f8991a869e2961e48b9dc9c0dac44129d82278149c107bfd9117e41881"
  },
  "tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B": {
   "changed": null,

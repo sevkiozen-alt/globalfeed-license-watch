@@ -43,7 +43,7 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2026-12-16 · 301 models_
+_Last checked: 2026-12-17 · 308 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
@@ -58,6 +58,9 @@ _Last checked: 2026-12-16 · 301 models_
 | allenai | [maniflow-tb](https://huggingface.co/allenai/maniflow-tb) | apache-2.0 | [LICENSE](data/licenses/allenai/maniflow-tb.txt) | - |
 | allenai | [Molmo2-4B-tb](https://huggingface.co/allenai/Molmo2-4B-tb) | apache-2.0 | none | - |
 | allenai | [Molmo3-8B](https://huggingface.co/allenai/Molmo3-8B) | apache-2.0 | none | - |
+| allenai | [molmoweb2_2B](https://huggingface.co/allenai/molmoweb2_2B) | apache-2.0 | none | - |
+| allenai | [molmoweb2_2B_stage1](https://huggingface.co/allenai/molmoweb2_2B_stage1) | apache-2.0 | none | - |
+| allenai | [molmoweb2_2B_stage2](https://huggingface.co/allenai/molmoweb2_2B_stage2) | apache-2.0 | none | - |
 | allenai | [molmoweb2_4B](https://huggingface.co/allenai/molmoweb2_4B) | apache-2.0 | none | - |
 | allenai | [molmoweb2_9B](https://huggingface.co/allenai/molmoweb2_9B) | apache-2.0 | none | - |
 | allenai | [molmoweb2_9B_stage1](https://huggingface.co/allenai/molmoweb2_9B_stage1) | apache-2.0 | none | - |
@@ -71,6 +74,7 @@ _Last checked: 2026-12-16 · 301 models_
 | allenai | [OlmoEarth-v1_3-Base](https://huggingface.co/allenai/OlmoEarth-v1_3-Base) | other | [LICENSE.txt](data/licenses/allenai/OlmoEarth-v1_3-Base.txt) | - |
 | allenai | [RoboTracker](https://huggingface.co/allenai/RoboTracker) | apache-2.0 | none | - |
 | allenai | [RoboTracker-Warp](https://huggingface.co/allenai/RoboTracker-Warp) | cc-by-nc-4.0 | none | - |
+| allenai | [SamudrACE2-CM4](https://huggingface.co/allenai/SamudrACE2-CM4) | apache-2.0 | none | - |
 | allenai | [scibert_scivocab_uncased](https://huggingface.co/allenai/scibert_scivocab_uncased) | not set | none | - |
 | allenai | [specter2_base](https://huggingface.co/allenai/specter2_base) | apache-2.0 | none | - |
 | allenai | [specter3-large](https://huggingface.co/allenai/specter3-large) | apache-2.0 | none | - |
@@ -129,6 +133,9 @@ _Last checked: 2026-12-16 · 301 models_
 | google | [gemma-4-26B-A4B-it](https://huggingface.co/google/gemma-4-26B-A4B-it) | apache-2.0 | none | - |
 | google | [gemma-4-31B-it](https://huggingface.co/google/gemma-4-31B-it) | apache-2.0 | none | - |
 | google | [gemma-4-E4B-it](https://huggingface.co/google/gemma-4-E4B-it) | apache-2.0 | none | - |
+| google | [glr-v4](https://huggingface.co/google/glr-v4) | apache-2.0 | none | - |
+| google | [gmr-v4](https://huggingface.co/google/gmr-v4) | apache-2.0 | none | - |
+| google | [gnm-expression-mapper-v4](https://huggingface.co/google/gnm-expression-mapper-v4) | apache-2.0 | none | - |
 | google | [gnm-v3](https://huggingface.co/google/gnm-v3) | apache-2.0 | none | - |
 | google | [magenta-realtime-3](https://huggingface.co/google/magenta-realtime-3) | cc-by-4.0 | none | - |
 | google | [medgemma-2-26B-A4B-it](https://huggingface.co/google/medgemma-2-26B-A4B-it) | other (health-ai-developer-foundations) | none | - |
@@ -322,7 +329,7 @@ _Last checked: 2026-12-16 · 301 models_
 | tencent | [Hy4-FP8](https://huggingface.co/tencent/Hy4-FP8) | other (tencent-hy-license) | [LICENSE](data/licenses/tencent/Hy4-FP8.txt) | - |
 | tencent | [LIVoice-Simul-4B](https://huggingface.co/tencent/LIVoice-Simul-4B) | apache-2.0 | [LICENSE](data/licenses/tencent/LIVoice-Simul-4B.txt) | - |
 | tencent | [OmniEVIE-4B](https://huggingface.co/tencent/OmniEVIE-4B) | apache-2.0 | [LICENSE.txt](data/licenses/tencent/OmniEVIE-4B.txt) | - |
-| tencent | [Qwen3.8-27B-DSpine-b16](https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16) | apache-2.0 | [LICENSE](data/licenses/tencent/Qwen3.8-27B-DSpine-b16.txt) | - |
+| tencent | [Qwen3.8-27B-DSpine-b16](https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16) | apache-2.0 | [LICENSE](data/licenses/tencent/Qwen3.8-27B-DSpine-b16.txt) | 2026-12-17 |
 | tencent | [Tencent-Yuanbao-Reranker-v1.5-0.4B](https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B) | other (tencent-yuanbao-reranker-license) | [LICENSE](data/licenses/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B.txt) | - |
 | tencent | [Tencent-Yuanbao-Reranker-v1.5-2B](https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-2B) | other (tencent-yuanbao-reranker-license) | [LICENSE](data/licenses/tencent/Tencent-Yuanbao-Reranker-v1.5-2B.txt) | - |
 | tencent | [WeMM-Ecom-2B-GPTQ](https://huggingface.co/tencent/WeMM-Ecom-2B-GPTQ) | apache-2.0 | [LICENSE](data/licenses/tencent/WeMM-Ecom-2B-GPTQ.txt) | - |
