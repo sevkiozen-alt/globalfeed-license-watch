@@ -549,6 +549,16 @@
   "license_name": null,
   "license_sha256": null
  },
+ "allenai/OLMo-2-0425-1B-Instruct": {
+  "changed": null,
+  "created": "2025-04-29",
+  "first_seen": "2026-12-18",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
  "allenai/OLMoE-1B-7B-0125-Instruct": {
   "changed": null,
   "created": "2025-01-27",
@@ -1239,6 +1249,16 @@
   "license_name": null,
   "license_sha256": null
  },
+ "google/gnm-v4": {
+  "changed": null,
+  "created": "2026-12-15",
+  "first_seen": "2026-12-18",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
  "google/magenta-realtime-3": {
   "changed": null,
   "created": "2026-12-07",
@@ -1413,6 +1433,16 @@
   "changed": null,
   "created": "2026-10-22",
   "first_seen": "2026-11-04",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
+ "ibm-granite/granite-switch-4.2-preview": {
+  "changed": null,
+  "created": "2026-12-14",
+  "first_seen": "2026-12-18",
   "gated": false,
   "license": "apache-2.0",
   "license_file": null,
@@ -1878,6 +1908,26 @@
   "license_file": "LICENSE",
   "license_name": null,
   "license_sha256": "56c6305bcec42b766e93e39d38cdce24f61588719afee085d86c0fa741c20a61"
+ },
+ "mistralai/NemoChonk-Flash-422B-A24B-Preview": {
+  "changed": null,
+  "created": "2026-12-16",
+  "first_seen": "2026-12-18",
+  "gated": false,
+  "license": "other",
+  "license_file": "LICENSE.md",
+  "license_name": "mistral-5-ecosystem-open-weight-license",
+  "license_sha256": "6fe2ba6703c7530629e338d7e6cbb5e31a3bce8140872798fd75f21f2f70d38b"
+ },
+ "mistralai/NemoChonk-Nano-95B-A7B-Preview": {
+  "changed": null,
+  "created": "2026-12-16",
+  "first_seen": "2026-12-18",
+  "gated": false,
+  "license": "other",
+  "license_file": "LICENSE.md",
+  "license_name": "mistral-5-ecosystem-open-weight-license",
+  "license_sha256": "6fe2ba6703c7530629e338d7e6cbb5e31a3bce8140872798fd75f21f2f70d38b"
  },
  "mistralai/Timestral-123M": {
   "changed": null,
@@ -2649,6 +2699,16 @@
   "license_name": null,
   "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
  },
+ "tencent/HY-MT1.5-1.8B-GGUF": {
+  "changed": null,
+  "created": "2025-12-30",
+  "first_seen": "2026-12-18",
+  "gated": false,
+  "license": null,
+  "license_file": "License.txt",
+  "license_name": null,
+  "license_sha256": "d7d9db858500ac9073f4b5decef8e208454357226f535f65079ce4376047569f"
+ },
  "tencent/Hunyuan3D-2": {
   "changed": null,
   "created": "2025-01-20",
@@ -2828,6 +2888,16 @@
   "license_file": "LICENSE",
   "license_name": null,
   "license_sha256": "9e59c3f8991a869e2961e48b9dc9c0dac44129d82278149c107bfd9117e41881"
+ },
+ "tencent/Qwen4-35B-A3B-DSpine2-b8": {
+  "changed": null,
+  "created": "2026-12-17",
+  "first_seen": "2026-12-18",
+  "gated": false,
+  "license": "apache-2.0",
+  "license_file": "LICENSE.txt",
+  "license_name": null,
+  "license_sha256": "7d92d2b83c84818083e60c91b4e19519eca160e5dc1b7d84dcc08dce1d9b53b3"
  },
  "tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B": {
   "changed": null,

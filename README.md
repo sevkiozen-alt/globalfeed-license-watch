@@ -43,7 +43,7 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2026-12-17 · 308 models_
+_Last checked: 2026-12-18 · 315 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
@@ -66,6 +66,7 @@ _Last checked: 2026-12-17 · 308 models_
 | allenai | [molmoweb2_9B_stage1](https://huggingface.co/allenai/molmoweb2_9B_stage1) | apache-2.0 | none | - |
 | allenai | [molmoweb2_9B_stage2](https://huggingface.co/allenai/molmoweb2_9B_stage2) | apache-2.0 | none | - |
 | allenai | [OLMo-2-0425-1B](https://huggingface.co/allenai/OLMo-2-0425-1B) | apache-2.0 | none | - |
+| allenai | [OLMo-2-0425-1B-Instruct](https://huggingface.co/allenai/OLMo-2-0425-1B-Instruct) | apache-2.0 | none | - |
 | allenai | [Olmo-3-7B-Instruct](https://huggingface.co/allenai/Olmo-3-7B-Instruct) | apache-2.0 | none | - |
 | allenai | [olmOCR-2-7B-1025-FP8](https://huggingface.co/allenai/olmOCR-2-7B-1025-FP8) | apache-2.0 | none | - |
 | allenai | [olmOCR-7B-0825-FP8](https://huggingface.co/allenai/olmOCR-7B-0825-FP8) | apache-2.0 | none | - |
@@ -137,6 +138,7 @@ _Last checked: 2026-12-17 · 308 models_
 | google | [gmr-v4](https://huggingface.co/google/gmr-v4) | apache-2.0 | none | - |
 | google | [gnm-expression-mapper-v4](https://huggingface.co/google/gnm-expression-mapper-v4) | apache-2.0 | none | - |
 | google | [gnm-v3](https://huggingface.co/google/gnm-v3) | apache-2.0 | none | - |
+| google | [gnm-v4](https://huggingface.co/google/gnm-v4) | apache-2.0 | none | - |
 | google | [magenta-realtime-3](https://huggingface.co/google/magenta-realtime-3) | cc-by-4.0 | none | - |
 | google | [medgemma-2-26B-A4B-it](https://huggingface.co/google/medgemma-2-26B-A4B-it) | other (health-ai-developer-foundations) | none | - |
 | google | [medgemma-2-E4B-it](https://huggingface.co/google/medgemma-2-E4B-it) | other (health-ai-developer-foundations) | none | - |
@@ -155,6 +157,7 @@ _Last checked: 2026-12-17 · 308 models_
 | ibm-granite | [granite-switch-4.1-30b-GGUF](https://huggingface.co/ibm-granite/granite-switch-4.1-30b-GGUF) | apache-2.0 | none | - |
 | ibm-granite | [granite-switch-4.1-8b](https://huggingface.co/ibm-granite/granite-switch-4.1-8b) | apache-2.0 | none | - |
 | ibm-granite | [granite-switch-4.1-8b-GGUF](https://huggingface.co/ibm-granite/granite-switch-4.1-8b-GGUF) | apache-2.0 | none | - |
+| ibm-granite | [granite-switch-4.2-preview](https://huggingface.co/ibm-granite/granite-switch-4.2-preview) | apache-2.0 | none | - |
 | ibm-granite | [granite-timeseries-patchtst-fm-r2](https://huggingface.co/ibm-granite/granite-timeseries-patchtst-fm-r2) | openmdw-1.0 | [LICENSE](data/licenses/ibm-granite/granite-timeseries-patchtst-fm-r2.txt) | - |
 | ibm-granite | [granite-timeseries-tspulse-r1](https://huggingface.co/ibm-granite/granite-timeseries-tspulse-r1) | apache-2.0 | none | - |
 | ibm-granite | [granite-timeseries-ttm-r3](https://huggingface.co/ibm-granite/granite-timeseries-ttm-r3) | apache-2.0 | none | - |
@@ -220,6 +223,8 @@ _Last checked: 2026-12-17 · 308 models_
 | mistralai | [Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3) | apache-2.0 | none | - |
 | mistralai | [Mistral-Large-4-1T-A52B-NVFP4](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B-NVFP4) | other | [LICENSE](data/licenses/mistralai/Mistral-Large-4-1T-A52B-NVFP4.txt) | - |
 | mistralai | [Mistral-Multimodal-Embed-1B](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) | apache-2.0 | [LICENSE](data/licenses/mistralai/Mistral-Multimodal-Embed-1B.txt) | - |
+| mistralai | [NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) | other (mistral-5-ecosystem-open-weight-license) | [LICENSE.md](data/licenses/mistralai/NemoChonk-Flash-422B-A24B-Preview.txt) | - |
+| mistralai | [NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) | other (mistral-5-ecosystem-open-weight-license) | [LICENSE.md](data/licenses/mistralai/NemoChonk-Nano-95B-A7B-Preview.txt) | - |
 | mistralai | [Timestral-123M](https://huggingface.co/mistralai/Timestral-123M) | other | [LICENSE](data/licenses/mistralai/Timestral-123M.txt) | - |
 | mistralai | [Timestral-28M](https://huggingface.co/mistralai/Timestral-28M) | other | [LICENSE](data/licenses/mistralai/Timestral-28M.txt) | - |
 | mistralai | [Timestral-5M](https://huggingface.co/mistralai/Timestral-5M) | other | [LICENSE](data/licenses/mistralai/Timestral-5M.txt) | - |
@@ -317,6 +322,7 @@ _Last checked: 2026-12-17 · 308 models_
 | tencent | [Hy-Embodied-Apexio-1.0](https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0) | not set | none | - |
 | tencent | [Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin](https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin) | apache-2.0 | [LICENSE](data/licenses/tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin.txt) | - |
 | tencent | [Hy-Embodied-Apexio-1.0-s-rynn1.1](https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-s-rynn1.1) | apache-2.0 | [LICENSE](data/licenses/tencent/Hy-Embodied-Apexio-1.0-s-rynn1.1.txt) | - |
+| tencent | [HY-MT1.5-1.8B-GGUF](https://huggingface.co/tencent/HY-MT1.5-1.8B-GGUF) | not set | [License.txt](data/licenses/tencent/HY-MT1.5-1.8B-GGUF.txt) | - |
 | tencent | [Hy-MT2-1.8B-GGUF](https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF) | apache-2.0 | [LICENSE.txt](data/licenses/tencent/Hy-MT2-1.8B-GGUF.txt) | - |
 | tencent | [Hy-MT2-7B-GGUF](https://huggingface.co/tencent/Hy-MT2-7B-GGUF) | apache-2.0 | [LICENSE.txt](data/licenses/tencent/Hy-MT2-7B-GGUF.txt) | - |
 | tencent | [Hy-Nomas-Diffusers](https://huggingface.co/tencent/Hy-Nomas-Diffusers) | apache-2.0 | [LICENSE](data/licenses/tencent/Hy-Nomas-Diffusers.txt) | - |
@@ -330,6 +336,7 @@ _Last checked: 2026-12-17 · 308 models_
 | tencent | [LIVoice-Simul-4B](https://huggingface.co/tencent/LIVoice-Simul-4B) | apache-2.0 | [LICENSE](data/licenses/tencent/LIVoice-Simul-4B.txt) | - |
 | tencent | [OmniEVIE-4B](https://huggingface.co/tencent/OmniEVIE-4B) | apache-2.0 | [LICENSE.txt](data/licenses/tencent/OmniEVIE-4B.txt) | - |
 | tencent | [Qwen3.8-27B-DSpine-b16](https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16) | apache-2.0 | [LICENSE](data/licenses/tencent/Qwen3.8-27B-DSpine-b16.txt) | 2026-12-17 |
+| tencent | [Qwen4-35B-A3B-DSpine2-b8](https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8) | apache-2.0 | [LICENSE.txt](data/licenses/tencent/Qwen4-35B-A3B-DSpine2-b8.txt) | - |
 | tencent | [Tencent-Yuanbao-Reranker-v1.5-0.4B](https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B) | other (tencent-yuanbao-reranker-license) | [LICENSE](data/licenses/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B.txt) | - |
 | tencent | [Tencent-Yuanbao-Reranker-v1.5-2B](https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-2B) | other (tencent-yuanbao-reranker-license) | [LICENSE](data/licenses/tencent/Tencent-Yuanbao-Reranker-v1.5-2B.txt) | - |
 | tencent | [WeMM-Ecom-2B-GPTQ](https://huggingface.co/tencent/WeMM-Ecom-2B-GPTQ) | apache-2.0 | [LICENSE](data/licenses/tencent/WeMM-Ecom-2B-GPTQ.txt) | - |
