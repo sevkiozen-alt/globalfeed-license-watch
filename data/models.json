@@ -579,6 +579,16 @@
   "license_name": null,
   "license_sha256": null
  },
+ "allenai/Olmo-Research-Preview-72B-A4B-Base": {
+  "changed": null,
+  "created": "2026-12-15",
+  "first_seen": "2026-12-19",
+  "gated": true,
+  "license": "other",
+  "license_file": null,
+  "license_name": "olmo-research-preview",
+  "license_sha256": null
+ },
  "allenai/OlmoEarth-v1_2-FT-LFMC-Base": {
   "changed": null,
   "created": "2026-10-23",
@@ -2258,6 +2268,16 @@
   "license_file": "LICENSE",
   "license_name": "openmdw-1.1",
   "license_sha256": "5ae76a0d16eef67e28c81bfdb0b3c8687d14e9b57094090151e7541aac457ae9"
+ },
+ "nvidia/Nemotron-Labs-Cascade-3-30B-A3B": {
+  "changed": null,
+  "created": "2026-12-18",
+  "first_seen": "2026-12-19",
+  "gated": false,
+  "license": "other",
+  "license_file": null,
+  "license_name": "openmdw-1.1",
+  "license_sha256": null
  },
  "nvidia/Nemotron-Labs-Sigma-distill-8B-nfe16": {
   "changed": null,
