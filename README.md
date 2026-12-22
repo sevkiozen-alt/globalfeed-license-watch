@@ -43,7 +43,7 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2026-12-21 · 317 models_
+_Last checked: 2026-12-22 · 323 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
@@ -169,10 +169,14 @@ _Last checked: 2026-12-21 · 317 models_
 | LiquidAI | [LFM2.5-230M-Base](https://huggingface.co/LiquidAI/LFM2.5-230M-Base) | other (lfm1.0) | [LICENSE](data/licenses/LiquidAI/LFM2.5-230M-Base.txt) | - |
 | LiquidAI | [LFM2.5-Audio-1.5B-GGUF](https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B-GGUF) | other (lfm1.0) | [LICENSE](data/licenses/LiquidAI/LFM2.5-Audio-1.5B-GGUF.txt) | - |
 | LiquidAI | [LFM2.5-Audio-1.5B-JP-GGUF](https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B-JP-GGUF) | other (lfm1.0) | [LICENSE](data/licenses/LiquidAI/LFM2.5-Audio-1.5B-JP-GGUF.txt) | - |
+| LiquidAI | [LFM3-1.7B-DFlash2-GGUF](https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2-GGUF) | other (lfm1.0) | [LICENSE](data/licenses/LiquidAI/LFM3-1.7B-DFlash2-GGUF.txt) | - |
+| LiquidAI | [LFM3-1.7B-DSpark-GGUF](https://huggingface.co/LiquidAI/LFM3-1.7B-DSpark-GGUF) | other (lfm1.0) | [LICENSE](data/licenses/LiquidAI/LFM3-1.7B-DSpark-GGUF.txt) | - |
 | LiquidAI | [LFM3-1.7B-GGUF](https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF) | other (lfm1.0) | [LICENSE](data/licenses/LiquidAI/LFM3-1.7B-GGUF.txt) | - |
 | LiquidAI | [LFM3-1.7B-MLX-5bit](https://huggingface.co/LiquidAI/LFM3-1.7B-MLX-5bit) | other (lfm1.0) | [LICENSE](data/licenses/LiquidAI/LFM3-1.7B-MLX-5bit.txt) | - |
 | LiquidAI | [LFM3-Audio-2B-GGUF](https://huggingface.co/LiquidAI/LFM3-Audio-2B-GGUF) | other (lfm1.0) | [LICENSE](data/licenses/LiquidAI/LFM3-Audio-2B-GGUF.txt) | - |
 | LiquidAI | [LFM3-Omni-2B-GGUF](https://huggingface.co/LiquidAI/LFM3-Omni-2B-GGUF) | other (lfm1.0) | [LICENSE](data/licenses/LiquidAI/LFM3-Omni-2B-GGUF.txt) | - |
+| LiquidAI | [LFM3-VL-2B-DFlash2-GGUF](https://huggingface.co/LiquidAI/LFM3-VL-2B-DFlash2-GGUF) | other (lfm1.0) | [LICENSE](data/licenses/LiquidAI/LFM3-VL-2B-DFlash2-GGUF.txt) | - |
+| LiquidAI | [LFM3-VL-2B-DSpark-GGUF](https://huggingface.co/LiquidAI/LFM3-VL-2B-DSpark-GGUF) | other (lfm1.0) | [LICENSE](data/licenses/LiquidAI/LFM3-VL-2B-DSpark-GGUF.txt) | - |
 | meta-llama | [Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) | llama3.1 | [LICENSE](data/licenses/meta-llama/Llama-3.1-8B-Instruct.txt) | - |
 | meta-llama | [Llama-3.2-1B](https://huggingface.co/meta-llama/Llama-3.2-1B) | llama3.2 | [LICENSE.txt](data/licenses/meta-llama/Llama-3.2-1B.txt) | - |
 | meta-llama | [Llama-3.2-1B-Instruct](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct) | llama3.2 | [LICENSE.txt](data/licenses/meta-llama/Llama-3.2-1B-Instruct.txt) | - |
@@ -270,6 +274,7 @@ _Last checked: 2026-12-21 · 317 models_
 | nvidia | [Qwen3.5-4B-Qwen3.8-27B-Draft](https://huggingface.co/nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft) | other (nvidia-open-model-agreement) | none | - |
 | nvidia | [Qwen3.6-35B-A3B-NVFP4](https://huggingface.co/nvidia/Qwen3.6-35B-A3B-NVFP4) | apache-2.0 | none | - |
 | nvidia | [Qwen3.8-Flash-Next-NVFP4-QAD](https://huggingface.co/nvidia/Qwen3.8-Flash-Next-NVFP4-QAD) | other (nvidia-open-model-license) | [LICENSE](data/licenses/nvidia/Qwen3.8-Flash-Next-NVFP4-QAD.txt) | - |
+| nvidia | [Qwen4-35B-A3B-FP4-Local](https://huggingface.co/nvidia/Qwen4-35B-A3B-FP4-Local) | apache-2.0 | [LICENSE](data/licenses/nvidia/Qwen4-35B-A3B-FP4-Local.txt) | - |
 | nvidia | [Qwen4-35B-A3B-NVFP4](https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4) | apache-2.0 | [LICENSE](data/licenses/nvidia/Qwen4-35B-A3B-NVFP4.txt) | - |
 | nvidia | [scenefields](https://huggingface.co/nvidia/scenefields) | other (nvidia-open-model-license) | LICENSE | - |
 | openai | [circuit-sparsity](https://huggingface.co/openai/circuit-sparsity) | apache-2.0 | [LICENSE.MD](data/licenses/openai/circuit-sparsity.txt) | - |
@@ -286,6 +291,7 @@ _Last checked: 2026-12-21 · 317 models_
 | Qwen | [Qwen-Image-2.1-PE-I2I](https://huggingface.co/Qwen/Qwen-Image-2.1-PE-I2I) | other (qwen-research) | [LICENSE](data/licenses/Qwen/Qwen-Image-2.1-PE-I2I.txt) | - |
 | Qwen | [Qwen-Image-2.1-PE-T2I](https://huggingface.co/Qwen/Qwen-Image-2.1-PE-T2I) | other (qwen-research) | [LICENSE](data/licenses/Qwen/Qwen-Image-2.1-PE-T2I.txt) | - |
 | Qwen | [Qwen-Image-2.1-Turbo](https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo) | other (qwen-research) | [LICENSE](data/licenses/Qwen/Qwen-Image-2.1-Turbo.txt) | - |
+| Qwen | [Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct) | apache-2.0 | [LICENSE](data/licenses/Qwen/Qwen2.5-7B-Instruct.txt) | - |
 | Qwen | [Qwen3-0.6B](https://huggingface.co/Qwen/Qwen3-0.6B) | apache-2.0 | [LICENSE](data/licenses/Qwen/Qwen3-0.6B.txt) | - |
 | Qwen | [Qwen3-14B](https://huggingface.co/Qwen/Qwen3-14B) | apache-2.0 | [LICENSE](data/licenses/Qwen/Qwen3-14B.txt) | - |
 | Qwen | [Qwen3-4B](https://huggingface.co/Qwen/Qwen3-4B) | apache-2.0 | [LICENSE](data/licenses/Qwen/Qwen3-4B.txt) | - |
