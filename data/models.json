@@ -2299,6 +2299,36 @@
   "license_name": "nvidia-nemotron-open-model-license",
   "license_sha256": null
  },
+ "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16": {
+  "changed": null,
+  "created": "2026-12-20",
+  "first_seen": "2026-12-23",
+  "gated": false,
+  "license": "other",
+  "license_file": null,
+  "license_name": "openmdw-1.1",
+  "license_sha256": null
+ },
+ "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF": {
+  "changed": null,
+  "created": "2026-12-22",
+  "first_seen": "2026-12-23",
+  "gated": false,
+  "license": "other",
+  "license_file": null,
+  "license_name": "openmdw-1.1",
+  "license_sha256": null
+ },
+ "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4": {
+  "changed": null,
+  "created": "2026-12-20",
+  "first_seen": "2026-12-23",
+  "gated": false,
+  "license": "other",
+  "license_file": null,
+  "license_name": "openmdw-1.1",
+  "license_sha256": null
+ },
  "nvidia/Nemotron-3.5-Rerank-1B-BF16": {
   "changed": null,
   "created": "2026-11-13",
