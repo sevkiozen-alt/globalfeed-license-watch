@@ -2969,6 +2969,26 @@
   "license_name": "tencent-hy-license",
   "license_sha256": "52755a6786f2f4b83b48cd7246aa9e34f7aac98563e4e60808ab02390799fdbd"
  },
+ "tencent/Hy4.1-flash": {
+  "changed": null,
+  "created": "2026-12-22",
+  "first_seen": "2026-12-24",
+  "gated": false,
+  "license": "other",
+  "license_file": "LICENSE",
+  "license_name": "tencent-hy-license",
+  "license_sha256": "52755a6786f2f4b83b48cd7246aa9e34f7aac98563e4e60808ab02390799fdbd"
+ },
+ "tencent/Hy4.1-flash-INT4": {
+  "changed": null,
+  "created": "2026-12-22",
+  "first_seen": "2026-12-24",
+  "gated": false,
+  "license": "other",
+  "license_file": "LICENSE",
+  "license_name": "tencent-hy-license",
+  "license_sha256": "52755a6786f2f4b83b48cd7246aa9e34f7aac98563e4e60808ab02390799fdbd"
+ },
  "tencent/LIVoice-Simul-4B": {
   "changed": null,
   "created": "2026-12-14",
@@ -3248,6 +3268,36 @@
   "license_file": "LICENSE",
   "license_name": null,
   "license_sha256": "30b85b6b9659f2e78aa259f8faf5d920a68dee7c9ced3fa6dba1f19f2bc4fca1"
+ },
+ "zai-org/GLM-5.4": {
+  "changed": null,
+  "created": "2026-12-01",
+  "first_seen": "2026-12-24",
+  "gated": false,
+  "license": "other",
+  "license_file": "LICENSE",
+  "license_name": null,
+  "license_sha256": "12802fe4b47b1bf247a923efa228ae1ccff067430685800e29c5690aa0eb8c04"
+ },
+ "zai-org/GLM-5.4-BF16": {
+  "changed": null,
+  "created": "2026-12-01",
+  "first_seen": "2026-12-24",
+  "gated": false,
+  "license": "other",
+  "license_file": "LICENSE",
+  "license_name": null,
+  "license_sha256": "12802fe4b47b1bf247a923efa228ae1ccff067430685800e29c5690aa0eb8c04"
+ },
+ "zai-org/GLM-5.4-FP8": {
+  "changed": null,
+  "created": "2026-12-01",
+  "first_seen": "2026-12-24",
+  "gated": false,
+  "license": "other",
+  "license_file": "LICENSE",
+  "license_name": null,
+  "license_sha256": "12802fe4b47b1bf247a923efa228ae1ccff067430685800e29c5690aa0eb8c04"
  },
  "zai-org/GLM-OCR": {
   "changed": null,

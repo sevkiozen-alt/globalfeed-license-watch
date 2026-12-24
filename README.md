@@ -43,7 +43,7 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2026-12-23 · 326 models_
+_Last checked: 2026-12-24 · 331 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
@@ -344,6 +344,8 @@ _Last checked: 2026-12-23 · 326 models_
 | tencent | [Hy4-flash-base](https://huggingface.co/tencent/Hy4-flash-base) | other (tencent-hy-license) | [LICENSE](data/licenses/tencent/Hy4-flash-base.txt) | - |
 | tencent | [Hy4-flash-FP8](https://huggingface.co/tencent/Hy4-flash-FP8) | other (tencent-hy-license) | [LICENSE](data/licenses/tencent/Hy4-flash-FP8.txt) | - |
 | tencent | [Hy4-FP8](https://huggingface.co/tencent/Hy4-FP8) | other (tencent-hy-license) | [LICENSE](data/licenses/tencent/Hy4-FP8.txt) | - |
+| tencent | [Hy4.1-flash](https://huggingface.co/tencent/Hy4.1-flash) | other (tencent-hy-license) | [LICENSE](data/licenses/tencent/Hy4.1-flash.txt) | - |
+| tencent | [Hy4.1-flash-INT4](https://huggingface.co/tencent/Hy4.1-flash-INT4) | other (tencent-hy-license) | [LICENSE](data/licenses/tencent/Hy4.1-flash-INT4.txt) | - |
 | tencent | [LIVoice-Simul-4B](https://huggingface.co/tencent/LIVoice-Simul-4B) | apache-2.0 | [LICENSE](data/licenses/tencent/LIVoice-Simul-4B.txt) | - |
 | tencent | [OmniEVIE-4B](https://huggingface.co/tencent/OmniEVIE-4B) | apache-2.0 | [LICENSE.txt](data/licenses/tencent/OmniEVIE-4B.txt) | - |
 | tencent | [Qwen3.8-27B-DSpine-b16](https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16) | apache-2.0 | [LICENSE](data/licenses/tencent/Qwen3.8-27B-DSpine-b16.txt) | 2026-12-17 |
@@ -372,6 +374,9 @@ _Last checked: 2026-12-23 · 326 models_
 | zai-org | [GLM-5.3-BF16](https://huggingface.co/zai-org/GLM-5.3-BF16) | other (glm-5.3) | [LICENSE](data/licenses/zai-org/GLM-5.3-BF16.txt) | - |
 | zai-org | [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) | mit | [LICENSE](data/licenses/zai-org/GLM-5.3-Flash.txt) | - |
 | zai-org | [GLM-5.3-Flash-BF16](https://huggingface.co/zai-org/GLM-5.3-Flash-BF16) | mit | [LICENSE](data/licenses/zai-org/GLM-5.3-Flash-BF16.txt) | - |
+| zai-org | [GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) | other | [LICENSE](data/licenses/zai-org/GLM-5.4.txt) | - |
+| zai-org | [GLM-5.4-BF16](https://huggingface.co/zai-org/GLM-5.4-BF16) | other | [LICENSE](data/licenses/zai-org/GLM-5.4-BF16.txt) | - |
+| zai-org | [GLM-5.4-FP8](https://huggingface.co/zai-org/GLM-5.4-FP8) | other | [LICENSE](data/licenses/zai-org/GLM-5.4-FP8.txt) | - |
 | zai-org | [GLM-OCR](https://huggingface.co/zai-org/GLM-OCR) | mit | none | - |
 <!-- table:end -->
 
