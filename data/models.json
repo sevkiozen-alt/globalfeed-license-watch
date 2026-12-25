@@ -1549,6 +1549,16 @@
   "license_name": null,
   "license_sha256": null
  },
+ "meta-llama/Llama-3.1-70B-Instruct": {
+  "changed": null,
+  "created": "2024-07-16",
+  "first_seen": "2026-12-25",
+  "gated": true,
+  "license": "llama3.1",
+  "license_file": "LICENSE",
+  "license_name": null,
+  "license_sha256": "64e1b2889b7892e6bbe7a7ed5bfe6ff793c61f9d584345f8f41cf9f5cb30a369"
+ },
  "meta-llama/Llama-3.1-8B-Instruct": {
   "changed": null,
   "created": "2024-07-18",
