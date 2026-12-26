@@ -43,7 +43,7 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2026-12-25 · 332 models_
+_Last checked: 2026-12-26 · 333 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
@@ -329,6 +329,7 @@ _Last checked: 2026-12-25 · 332 models_
 | stepfun-ai | [Step-5-Preview-BF16](https://huggingface.co/stepfun-ai/Step-5-Preview-BF16) | other | [LICENSE-CN.txt](data/licenses/stepfun-ai/Step-5-Preview-BF16.txt) | - |
 | stepfun-ai | [Step-5-Preview-NVFP4](https://huggingface.co/stepfun-ai/Step-5-Preview-NVFP4) | other (stepfun-model-license-1.0) | [LICENSE-CN.txt](data/licenses/stepfun-ai/Step-5-Preview-NVFP4.txt) | - |
 | stepfun-ai | [step3](https://huggingface.co/stepfun-ai/step3) | apache-2.0 | [LICENSE](data/licenses/stepfun-ai/step3.txt) | - |
+| tencent | [DeepSeek-V4.1-Flash-1214-DSpine2-b8](https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8) | apache-2.0 | [LICENSE.txt](data/licenses/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8.txt) | - |
 | tencent | [Hunyuan3D-2](https://huggingface.co/tencent/Hunyuan3D-2) | other (tencent-hunyuan-community) | [LICENSE](data/licenses/tencent/Hunyuan3D-2.txt) | - |
 | tencent | [HunyuanOCR](https://huggingface.co/tencent/HunyuanOCR) | other (tencent-hunyuan-community) | [LICENSE](data/licenses/tencent/HunyuanOCR.txt) | - |
 | tencent | [Hy-Embodied-Apexio-1.0](https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0) | not set | none | - |
@@ -350,7 +351,7 @@ _Last checked: 2026-12-25 · 332 models_
 | tencent | [LIVoice-Simul-4B](https://huggingface.co/tencent/LIVoice-Simul-4B) | apache-2.0 | [LICENSE](data/licenses/tencent/LIVoice-Simul-4B.txt) | - |
 | tencent | [OmniEVIE-4B](https://huggingface.co/tencent/OmniEVIE-4B) | apache-2.0 | [LICENSE.txt](data/licenses/tencent/OmniEVIE-4B.txt) | - |
 | tencent | [Qwen3.8-27B-DSpine-b16](https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16) | apache-2.0 | [LICENSE](data/licenses/tencent/Qwen3.8-27B-DSpine-b16.txt) | 2026-12-17 |
-| tencent | [Qwen4-35B-A3B-DSpine2-b8](https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8) | apache-2.0 | [LICENSE.txt](data/licenses/tencent/Qwen4-35B-A3B-DSpine2-b8.txt) | - |
+| tencent | [Qwen4-35B-A3B-DSpine2-b8](https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8) | apache-2.0 | [LICENSE.txt](data/licenses/tencent/Qwen4-35B-A3B-DSpine2-b8.txt) | 2026-12-26 |
 | tencent | [Tencent-Yuanbao-Reranker-v1.5-0.4B](https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B) | other (tencent-yuanbao-reranker-license) | [LICENSE](data/licenses/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B.txt) | - |
 | tencent | [Tencent-Yuanbao-Reranker-v1.5-2B](https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-2B) | other (tencent-yuanbao-reranker-license) | [LICENSE](data/licenses/tencent/Tencent-Yuanbao-Reranker-v1.5-2B.txt) | - |
 | tencent | [WeMM-Ecom-2B-GPTQ](https://huggingface.co/tencent/WeMM-Ecom-2B-GPTQ) | apache-2.0 | [LICENSE](data/licenses/tencent/WeMM-Ecom-2B-GPTQ.txt) | - |

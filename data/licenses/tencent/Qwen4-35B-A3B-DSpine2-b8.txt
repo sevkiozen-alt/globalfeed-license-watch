@@ -4,9 +4,9 @@ Copyright (C) 2026 Tencent. All rights reserved.
 
 DSpine2 is licensed under Apache-2.0. 
 
-For the avoidance of doubt, DSpine2 refers to Qwen4-35B-A3B-DSpine2-b8 and DeepSeek-V4.1-Flash-1214-DSpine2-b8 made publicly available by Tencent in accordance with Apache-2.0.
+For the avoidance of doubt, DSpine2 refers to Qwen4-35B-A3B-DSpine2-b8 and DeepSeek-V4.1-Flash-1214-DSpine2-b8 and GLM-5.3-Flash-DSpine2-b8 made publicly available by Tencent in accordance with Apache-2.0.
 
-DSpine2 is designed for use with either Qwen4-35B-A3B or DeepSeek-V4.1-Flash. DSpine2 itself was not trained on or derived from either model. References to Qwen4-35B-A3B and DeepSeek-V4.1-Flash are made solely to identify compatibility. All trademarks are the property of their respective owners; no endorsement, sponsorship, or affiliation is implied.
+DSpine2 is designed for use with either Qwen4-35B-A3B or DeepSeek-V4.1-Flash or GLM-5.3-Flash. DSpine2 itself was not trained on or derived from either model. References to Qwen4-35B-A3B and DeepSeek-V4.1-Flash and GLM-5.3-Flash are made solely to identify compatibility. All trademarks are the property of their respective owners; no endorsement, sponsorship, or affiliation is implied.
 
 Terms of the Apache-2.0 License:
 --------------------------------------------------------------------

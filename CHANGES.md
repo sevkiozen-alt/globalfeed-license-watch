@@ -1,5 +1,9 @@
 # License changes
 
+## 2026-12-26
+
+- **tencent/Qwen4-35B-A3B-DSpine2-b8**: `LICENSE.txt` text changed
+
 ## 2026-12-17
 
 - **tencent/Qwen3.8-27B-DSpine-b16**: `LICENSE` text changed
