@@ -43,7 +43,7 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2026-12-26 · 333 models_
+_Last checked: 2026-12-27 · 334 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
@@ -177,6 +177,7 @@ _Last checked: 2026-12-26 · 333 models_
 | LiquidAI | [LFM3-Omni-2B-GGUF](https://huggingface.co/LiquidAI/LFM3-Omni-2B-GGUF) | other (lfm1.0) | [LICENSE](data/licenses/LiquidAI/LFM3-Omni-2B-GGUF.txt) | - |
 | LiquidAI | [LFM3-VL-2B-DFlash2-GGUF](https://huggingface.co/LiquidAI/LFM3-VL-2B-DFlash2-GGUF) | other (lfm1.0) | [LICENSE](data/licenses/LiquidAI/LFM3-VL-2B-DFlash2-GGUF.txt) | - |
 | LiquidAI | [LFM3-VL-2B-DSpark-GGUF](https://huggingface.co/LiquidAI/LFM3-VL-2B-DSpark-GGUF) | other (lfm1.0) | [LICENSE](data/licenses/LiquidAI/LFM3-VL-2B-DSpark-GGUF.txt) | - |
+| meta-llama | [Llama-3.1-405B-FP8](https://huggingface.co/meta-llama/Llama-3.1-405B-FP8) | llama3.1 | [LICENSE](data/licenses/meta-llama/Llama-3.1-405B-FP8.txt) | - |
 | meta-llama | [Llama-3.1-70B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-70B-Instruct) | llama3.1 | [LICENSE](data/licenses/meta-llama/Llama-3.1-70B-Instruct.txt) | - |
 | meta-llama | [Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) | llama3.1 | [LICENSE](data/licenses/meta-llama/Llama-3.1-8B-Instruct.txt) | - |
 | meta-llama | [Llama-3.2-1B](https://huggingface.co/meta-llama/Llama-3.2-1B) | llama3.2 | [LICENSE.txt](data/licenses/meta-llama/Llama-3.2-1B.txt) | - |
