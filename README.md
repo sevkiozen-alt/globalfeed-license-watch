@@ -43,7 +43,7 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2026-12-28 · 335 models_
+_Last checked: 2026-12-29 · 338 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
@@ -148,6 +148,7 @@ _Last checked: 2026-12-28 · 335 models_
 | google | [vit-base-patch16-224](https://huggingface.co/google/vit-base-patch16-224) | apache-2.0 | none | - |
 | ibm-granite | [granite-4.1-30b-fp8](https://huggingface.co/ibm-granite/granite-4.1-30b-fp8) | apache-2.0 | none | - |
 | ibm-granite | [granite-4.1-3b](https://huggingface.co/ibm-granite/granite-4.1-3b) | apache-2.0 | none | - |
+| ibm-granite | [granite-4.2-8b-GGUF](https://huggingface.co/ibm-granite/granite-4.2-8b-GGUF) | apache-2.0 | none | - |
 | ibm-granite | [granite-docling-258M](https://huggingface.co/ibm-granite/granite-docling-258M) | apache-2.0 | none | - |
 | ibm-granite | [granite-docling-v2-2b](https://huggingface.co/ibm-granite/granite-docling-v2-2b) | apache-2.0 | none | - |
 | ibm-granite | [granite-docling-v2-2b-mlx](https://huggingface.co/ibm-granite/granite-docling-v2-2b-mlx) | apache-2.0 | none | - |
@@ -275,6 +276,7 @@ _Last checked: 2026-12-28 · 335 models_
 | nvidia | [NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16) | other (openmdw-1.1) | none | - |
 | nvidia | [NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF) | other (openmdw-1.1) | none | - |
 | nvidia | [NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4) | other (openmdw-1.1) | none | - |
+| nvidia | [NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF) | other (openmdw-1.1) | none | - |
 | nvidia | [Qwen3.5-0.8B-Qwen3.8-27B-Draft](https://huggingface.co/nvidia/Qwen3.5-0.8B-Qwen3.8-27B-Draft) | other (nvidia-open-model-agreement) | none | - |
 | nvidia | [Qwen3.5-4B-Qwen3.8-27B-Draft](https://huggingface.co/nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft) | other (nvidia-open-model-agreement) | none | - |
 | nvidia | [Qwen3.6-35B-A3B-NVFP4](https://huggingface.co/nvidia/Qwen3.6-35B-A3B-NVFP4) | apache-2.0 | none | - |
@@ -303,6 +305,7 @@ _Last checked: 2026-12-28 · 335 models_
 | Qwen | [Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) | apache-2.0 | [LICENSE](data/licenses/Qwen/Qwen3-4B-Instruct-2507.txt) | - |
 | Qwen | [Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B) | apache-2.0 | [LICENSE](data/licenses/Qwen/Qwen3-8B.txt) | - |
 | Qwen | [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B) | apache-2.0 | none | - |
+| Qwen | [Qwen3-TTS-12Hz-1.7B-Base](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base) | apache-2.0 | none | - |
 | Qwen | [Qwen3-VL-8B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct) | apache-2.0 | none | - |
 | Qwen | [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | apache-2.0 | [LICENSE](data/licenses/Qwen/Qwen3.8-27B.txt) | - |
 | Qwen | [Qwen3.8-27B-FP8](https://huggingface.co/Qwen/Qwen3.8-27B-FP8) | apache-2.0 | [LICENSE](data/licenses/Qwen/Qwen3.8-27B-FP8.txt) | - |
