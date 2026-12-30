@@ -43,7 +43,7 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2026-12-29 · 338 models_
+_Last checked: 2026-12-30 · 339 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
@@ -353,6 +353,7 @@ _Last checked: 2026-12-29 · 338 models_
 | tencent | [Hy4-FP8](https://huggingface.co/tencent/Hy4-FP8) | other (tencent-hy-license) | [LICENSE](data/licenses/tencent/Hy4-FP8.txt) | - |
 | tencent | [Hy4.1-flash](https://huggingface.co/tencent/Hy4.1-flash) | other (tencent-hy-license) | [LICENSE](data/licenses/tencent/Hy4.1-flash.txt) | - |
 | tencent | [Hy4.1-flash-INT4](https://huggingface.co/tencent/Hy4.1-flash-INT4) | other (tencent-hy-license) | [LICENSE](data/licenses/tencent/Hy4.1-flash-INT4.txt) | - |
+| tencent | [Joi-C1-Avatar](https://huggingface.co/tencent/Joi-C1-Avatar) | other (minimax-h3-community) | [LICENSE](data/licenses/tencent/Joi-C1-Avatar.txt) | - |
 | tencent | [LIVoice-Simul-4B](https://huggingface.co/tencent/LIVoice-Simul-4B) | apache-2.0 | [LICENSE](data/licenses/tencent/LIVoice-Simul-4B.txt) | - |
 | tencent | [OmniEVIE-4B](https://huggingface.co/tencent/OmniEVIE-4B) | apache-2.0 | [LICENSE.txt](data/licenses/tencent/OmniEVIE-4B.txt) | - |
 | tencent | [Qwen3.8-27B-DSpine-b16](https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16) | apache-2.0 | [LICENSE](data/licenses/tencent/Qwen3.8-27B-DSpine-b16.txt) | 2026-12-17 |

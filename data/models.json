@@ -3059,6 +3059,16 @@
   "license_name": "tencent-hy-license",
   "license_sha256": "52755a6786f2f4b83b48cd7246aa9e34f7aac98563e4e60808ab02390799fdbd"
  },
+ "tencent/Joi-C1-Avatar": {
+  "changed": null,
+  "created": "2026-12-22",
+  "first_seen": "2026-12-30",
+  "gated": false,
+  "license": "other",
+  "license_file": "LICENSE",
+  "license_name": "minimax-h3-community",
+  "license_sha256": "163488e0b799f8a297270747967eb3f3531b9b9c80af63d11cb8f6cfe4d84932"
+ },
  "tencent/LIVoice-Simul-4B": {
   "changed": null,
   "created": "2026-12-14",
