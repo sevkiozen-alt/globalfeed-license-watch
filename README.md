@@ -43,7 +43,7 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2026-12-30 · 339 models_
+_Last checked: 2026-12-31 · 341 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
@@ -204,6 +204,7 @@ _Last checked: 2026-12-30 · 339 models_
 | microsoft | [moge-2-vitl](https://huggingface.co/microsoft/moge-2-vitl) | cc-by-nc-sa-4.0 | none | - |
 | microsoft | [moge-2-vitl-normal](https://huggingface.co/microsoft/moge-2-vitl-normal) | cc-by-nc-sa-4.0 | none | - |
 | microsoft | [moge-2-vits-normal](https://huggingface.co/microsoft/moge-2-vits-normal) | cc-by-nc-sa-4.0 | none | - |
+| microsoft | [MoGe-4D](https://huggingface.co/microsoft/MoGe-4D) | cc-by-nc-4.0 | none | - |
 | microsoft | [scFM-dataselection](https://huggingface.co/microsoft/scFM-dataselection) | mit | [LICENSE](data/licenses/microsoft/scFM-dataselection.txt) | - |
 | microsoft | [Sentiment-Analysis-7B](https://huggingface.co/microsoft/Sentiment-Analysis-7B) | mit | none | - |
 | microsoft | [Sico-GUI-0.8B](https://huggingface.co/microsoft/Sico-GUI-0.8B) | mit | none | - |
@@ -229,6 +230,7 @@ _Last checked: 2026-12-30 · 339 models_
 | mistralai | [Mistral-7B-Instruct-v0.3](https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3) | apache-2.0 | none | - |
 | mistralai | [Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1) | apache-2.0 | none | - |
 | mistralai | [Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3) | apache-2.0 | none | - |
+| mistralai | [Mistral-Large-4-1T-A52B](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B) | other | [LICENSE](data/licenses/mistralai/Mistral-Large-4-1T-A52B.txt) | - |
 | mistralai | [Mistral-Large-4-1T-A52B-NVFP4](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B-NVFP4) | other | [LICENSE](data/licenses/mistralai/Mistral-Large-4-1T-A52B-NVFP4.txt) | - |
 | mistralai | [Mistral-Multimodal-Embed-1B](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) | apache-2.0 | [LICENSE](data/licenses/mistralai/Mistral-Multimodal-Embed-1B.txt) | - |
 | mistralai | [NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) | other (mistral-5-ecosystem-open-weight-license) | [LICENSE.md](data/licenses/mistralai/NemoChonk-Flash-422B-A24B-Preview.txt) | - |

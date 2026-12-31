@@ -1779,6 +1779,16 @@
   "license_name": null,
   "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
  },
+ "microsoft/MoGe-4D": {
+  "changed": null,
+  "created": "2026-12-27",
+  "first_seen": "2026-12-31",
+  "gated": false,
+  "license": "cc-by-nc-4.0",
+  "license_file": null,
+  "license_name": null,
+  "license_sha256": null
+ },
  "microsoft/Sentiment-Analysis-7B": {
   "changed": null,
   "created": "2026-10-17",
@@ -1988,6 +1998,16 @@
   "license_file": null,
   "license_name": null,
   "license_sha256": null
+ },
+ "mistralai/Mistral-Large-4-1T-A52B": {
+  "changed": null,
+  "created": "2026-09-30",
+  "first_seen": "2026-12-31",
+  "gated": false,
+  "license": "other",
+  "license_file": "LICENSE",
+  "license_name": null,
+  "license_sha256": "d242ebedb53ffd7e26c220e3305665ca47e4e5267fa62ff4cdeb3953b8353c78"
  },
  "mistralai/Mistral-Large-4-1T-A52B-NVFP4": {
   "changed": null,
