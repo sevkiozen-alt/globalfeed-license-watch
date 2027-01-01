@@ -43,7 +43,7 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2026-12-31 · 341 models_
+_Last checked: 2027-01-01 · 342 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
@@ -260,6 +260,7 @@ _Last checked: 2026-12-31 · 341 models_
 | nvidia | [Gemma-4-26B-A4B-NVFP4](https://huggingface.co/nvidia/Gemma-4-26B-A4B-NVFP4) | apache-2.0 (apache-license-2.0) | none | - |
 | nvidia | [InternVideo2-CLIP-anomaly-detection](https://huggingface.co/nvidia/InternVideo2-CLIP-anomaly-detection) | other (nvidia-internal-scientific-research-and-development-model-license) | none | - |
 | nvidia | [Kimi-K3.1-Pro-NVFP4](https://huggingface.co/nvidia/Kimi-K3.1-Pro-NVFP4) | other (nvidia-open-model-agreement) | [LICENSE](data/licenses/nvidia/Kimi-K3.1-Pro-NVFP4.txt) | - |
+| nvidia | [Kumo-Tabular](https://huggingface.co/nvidia/Kumo-Tabular) | openmdw-1.1 | [LICENSE](data/licenses/nvidia/Kumo-Tabular.txt) | - |
 | nvidia | [Llama-3.2-1B-Qwen3.8-27B-Draft](https://huggingface.co/nvidia/Llama-3.2-1B-Qwen3.8-27B-Draft) | other (nvidia-open-model-agreement) | none | - |
 | nvidia | [Metatron-v1](https://huggingface.co/nvidia/Metatron-v1) | other (nvidia-open-model-license) | [LICENSE.pdf](data/licenses/nvidia/Metatron-v1.txt) | - |
 | nvidia | [MetricTrail](https://huggingface.co/nvidia/MetricTrail) | other (nvidia-open-model-license) | none | - |

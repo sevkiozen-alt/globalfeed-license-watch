@@ -2259,6 +2259,16 @@
   "license_name": "nvidia-open-model-agreement",
   "license_sha256": "da05c356f773d22a0e1c6de390f280304d7cee6eb56fa161aa789d30dedba63b"
  },
+ "nvidia/Kumo-Tabular": {
+  "changed": null,
+  "created": "2026-09-01",
+  "first_seen": "2027-01-01",
+  "gated": false,
+  "license": "openmdw-1.1",
+  "license_file": "LICENSE",
+  "license_name": null,
+  "license_sha256": "44b43ed7b8e0f987dc5e90fb6cb4b901eccf0b14dc9f17a9033951603851d37d"
+ },
  "nvidia/Llama-3.2-1B-Qwen3.8-27B-Draft": {
   "changed": null,
   "created": "2026-11-11",
