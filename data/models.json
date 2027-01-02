@@ -2559,6 +2559,16 @@
   "license_name": null,
   "license_sha256": "1d901210abb3a26a99745a03e2e618dd8f6f5e7da7b1064353cecbe89df43589"
  },
+ "nvidia/gr00t2-robodojo": {
+  "changed": null,
+  "created": "2027-01-02",
+  "first_seen": "2027-01-02",
+  "gated": false,
+  "license": "other",
+  "license_file": "LICENSE",
+  "license_name": "openmdw-1.1",
+  "license_sha256": "2ab44b68365473c112f5092211a38f231cb23e50de68b75a13369adbd76a74df"
+ },
  "nvidia/scenefields": {
   "changed": null,
   "created": "2026-12-12",

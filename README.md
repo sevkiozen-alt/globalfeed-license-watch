@@ -43,7 +43,7 @@ Python 3.10 or newer, no dependencies. Set `HF_TOKEN` to also read license files
 ## Current licenses
 
 <!-- table:start -->
-_Last checked: 2027-01-01 · 342 models_
+_Last checked: 2027-01-02 · 343 models_
 
 | Organisation | Model | License | License file | Last change |
 |---|---|---|---|---|
@@ -258,6 +258,7 @@ _Last checked: 2027-01-01 · 342 models_
 | nvidia | [EgoHand-v2-EA](https://huggingface.co/nvidia/EgoHand-v2-EA) | other (nvidia-software-and-model-evaluation-license) | none | - |
 | nvidia | [failure-gen-yam-bimanual-inference](https://huggingface.co/nvidia/failure-gen-yam-bimanual-inference) | not set | [LICENSE-DATA.md](data/licenses/nvidia/failure-gen-yam-bimanual-inference.txt) | - |
 | nvidia | [Gemma-4-26B-A4B-NVFP4](https://huggingface.co/nvidia/Gemma-4-26B-A4B-NVFP4) | apache-2.0 (apache-license-2.0) | none | - |
+| nvidia | [gr00t2-robodojo](https://huggingface.co/nvidia/gr00t2-robodojo) | other (openmdw-1.1) | [LICENSE](data/licenses/nvidia/gr00t2-robodojo.txt) | - |
 | nvidia | [InternVideo2-CLIP-anomaly-detection](https://huggingface.co/nvidia/InternVideo2-CLIP-anomaly-detection) | other (nvidia-internal-scientific-research-and-development-model-license) | none | - |
 | nvidia | [Kimi-K3.1-Pro-NVFP4](https://huggingface.co/nvidia/Kimi-K3.1-Pro-NVFP4) | other (nvidia-open-model-agreement) | [LICENSE](data/licenses/nvidia/Kimi-K3.1-Pro-NVFP4.txt) | - |
 | nvidia | [Kumo-Tabular](https://huggingface.co/nvidia/Kumo-Tabular) | openmdw-1.1 | [LICENSE](data/licenses/nvidia/Kumo-Tabular.txt) | - |
